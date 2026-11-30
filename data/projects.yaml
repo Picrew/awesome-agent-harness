@@ -989,6 +989,19 @@ entries:
   updated_at: '2026-09-18'
   license: Apache-2.0
   why_included: Strong example of a harness runtime built around repairability, rollback, and controlled long-running execution.
+- name: TriCall Harness
+  repo_url: https://github.com/jnukylinliu/tricall-harness
+  category: Harness Architecture & Orchestration
+  summary_en: Python agent harness separating LLM planning, controlled execution, evidence evaluation, and grounded answering.
+  summary_zh: Python Agent Harness，分离 LLM 规划、执行控制、证据评估与基于证据的回答生成。
+  tags:
+  - python
+  - agent-harness
+  - observability
+  stars_snapshot: 1
+  updated_at: '2026-11-30'
+  license: MIT
+  why_included: Reusable three-phase lifecycle with Python admission, Retail and Excel examples, and complete JSON execution traces.
 - name: Graphify
   repo_url: https://github.com/Graphify-Labs/graphify
   category: Context & Working-State Engineering
