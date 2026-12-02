@@ -1451,6 +1451,20 @@ entries:
   license: MIT
   why_included: README maps concrete code to harness sub-problems including state-machine gates, lifecycle interceptors, context
     recovery across compaction, tool gating, and review loops.
+- name: Tiny Context (Project Tiny Context Harness)
+  repo_url: https://github.com/Seven128/project-tiny-context-harness
+  category: Context & Working-State Engineering
+  summary_en: Repo-native project memory for coding agents with a ~500-token AGENTS.md contract, L0-L3 deterministic path routing (context.toml + context for --git-diff), and validate-context/doctor checks in plain Git files.
+  summary_zh: 面向 Coding Agent 的仓库原生项目记忆层：~500 tokens 的 AGENTS.md 启动契约、基于 context.toml 与 context for --git-diff 的 L0-L3 确定性路径路由，以及 validate-context/doctor 校验与预算检查。
+  tags:
+  - context
+  - memory
+  - coding-agents
+  - validation
+  stars_snapshot: 4
+  updated_at: '2026-12-02'
+  license: MIT
+  why_included: Keeps durable repo intent, boundaries, ownership, and verification entrypoints in plain Git files with deterministic L0-L3 path routing and structural checks across coding-agent hosts.
 - name: Daytona
   repo_url: https://github.com/daytonaio/daytona
   category: Execution Substrates & Sandboxing
