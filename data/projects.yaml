@@ -5329,3 +5329,18 @@ entries:
   updated_at: '2025-01-01'
   license: n/a
   why_included: High-signal practitioner framing for harness-first implementation.
+- name: McpStamp Check
+  repo_url: https://github.com/theluckystrike/mcpstamp-check
+  category: Guardrails, Security & Governance
+  summary_en: Open-source CLI and hosted MCP auditing server that verifies live Streamable HTTP handshakes, protocol version
+    headers, tool annotations, and schema hygiene across Claude, ChatGPT, and Gemini.
+  summary_zh: 开源 CLI 与托管式 MCP 审计服务器，用于在 Claude、ChatGPT 与 Gemini 间验证实时 Streamable HTTP 握手、协议版本头、工具注解与 Schema 规范。
+  tags:
+  - mcp
+  - auditing
+  - governance
+  - security
+  stars_snapshot: 0
+  updated_at: '2026-11-02'
+  license: MIT
+  why_included: Automated live protocol and schema verification for remote MCP servers used inside production agent harnesses.
