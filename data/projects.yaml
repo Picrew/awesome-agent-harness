@@ -4801,6 +4801,21 @@ entries:
   license: Apache-2.0
   why_included: README expands Utah as Universally Triggered Agent Harness and documents durable LLM/tool steps, retries,
     singleton concurrency, cancellation, channels, and local worker operation.
+- name: Dusk Code
+  repo_url: https://github.com/DroBov1Tya/dusk_code
+  category: Reference Harness Implementations
+  summary_en: Rust coding agent with one core behind terminal, desktop and browser clients, agent teams in isolated git worktrees
+    merged through a queue, and sandboxed plugins.
+  summary_zh: Rust 编写的编码代理，单一核心对接终端、桌面与浏览器客户端，代理团队在隔离的 git worktree 中工作并经合并队列落地，插件在沙箱中运行。
+  tags:
+  - coding-agent
+  - subagents
+  - worktrees
+  stars_snapshot: 7
+  updated_at: '2026-12-03'
+  license: MIT
+  why_included: README documents an inspectable harness with a separate core and protocol, team runs in per-task git worktrees
+    landed through a merge queue with gates, approval modes, and sandboxed plugins from a signed store.
 - name: awesome-claude-code
   repo_url: https://github.com/hesreallyhim/awesome-claude-code
   category: Essential Readings & Ecosystem Maps
