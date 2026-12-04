@@ -3450,6 +3450,22 @@ entries:
   license: Apache-2.0
   why_included: README documents deterministic runtime contracts for agent actions across LangChain, Claude Agent, OpenAI
     Agents, Google ADK, CrewAI, Vercel AI, MCP, and custom loops.
+- name: Atlas
+  repo_url: https://github.com/sunwenzhe-git/atlas
+  category: Guardrails, Security & Governance
+  summary_en: Repository-level Project Harness that compiles specs and acceptance criteria into repo-local expected assets, then reconciles them with deterministic gates and E2E acceptance instead of agent self-report.
+  summary_zh: 仓库级 Project Harness：把规格与验收标准编译成仓库内的应然资产，再用确定性门禁与 E2E 验收对账，不依赖 agent 自证完成。
+  tags:
+  - project-harness
+  - workflow-governance
+  - gates
+  - e2e-testing
+  - cross-agent
+  stars_snapshot: 409
+  updated_at: '2026-12-04'
+  license: Apache-2.0
+  why_included: Defines Project Harness as a layer above Agent Harness and ships a CLI whose gates fail with non-zero exit codes, keeping contracts in Git so the same harness persists across Claude Code, Codex, and Cursor.
+
 - name: DashClaw
   repo_url: https://github.com/ucsandman/DashClaw
   category: Guardrails, Security & Governance
