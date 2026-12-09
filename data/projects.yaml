@@ -57,6 +57,20 @@ entries:
   license: MIT
   why_included: README documents install paths for Claude Code, Codex, Codex App, Gemini CLI, OpenCode, Cursor, and Copilot
     CLI plus mandatory planning, worktree, TDD, review, and subagent workflows.
+- name: AI-Driven Dev
+  repo_url: https://github.com/ai-driven-dev/framework
+  category: Harness Architecture & Orchestration
+  summary_en: AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases.
+  summary_zh: AI-Driven Development 框架，帮助工程团队从想法推进到 PR 草稿。它运用 harness engineering 承载项目上下文，并在新项目与遗留代码库中统一各 AI 编码工具的交付流程。
+  tags:
+  - skills
+  - workflow
+  - cross-agent
+  stars_snapshot: 590
+  updated_at: '2026-11-30'
+  license: MIT
+  why_included: README documents install paths for Claude Code, Cursor, GitHub Copilot, Codex, OpenCode, Kilo Code,
+    Antigravity CLI, Kiro, and Kimi Code CLI plus an orchestrated skill chain from spec and plan to review and draft pull request.
 - name: Matt Pocock Skills
   repo_url: https://github.com/mattpocock/skills
   category: Harness Architecture & Orchestration
