@@ -60,8 +60,8 @@ entries:
 - name: AI-Driven Dev
   repo_url: https://github.com/ai-driven-dev/framework
   category: Harness Architecture & Orchestration
-  summary_en: French open-source framework that standardizes AI coding workflows for high-quality code with fewer tokens on modern and legacy stacks.
-  summary_zh: 法国开源框架，统一 AI 编码工作流，以更少的 token 在现代与遗留技术栈上产出高质量代码。
+  summary_en: AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases.
+  summary_zh: AI-Driven Development 框架，帮助工程团队从想法推进到 PR 草稿。它运用 harness engineering 承载项目上下文，并在新项目与遗留代码库中统一各 AI 编码工具的交付流程。
   tags:
   - skills
   - workflow
