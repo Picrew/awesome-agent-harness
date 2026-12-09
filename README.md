@@ -293,6 +293,7 @@ Notes:
 | OpenHands Benchmarks | [GitHub](https://github.com/OpenHands/benchmarks) | [![star](https://img.shields.io/badge/star-124-f4b400?style=flat-square)](https://github.com/OpenHands/benchmarks) | openhands, eval, harness | Evaluation harness and benchmark definitions for OpenHands systems. |
 | WebArena-Verified | [GitHub](https://github.com/ServiceNow/webarena-verified) | [![star](https://img.shields.io/badge/star-60-f4b400?style=flat-square)](https://github.com/ServiceNow/webarena-verified) | web-agent, benchmark, deterministic | Verified web-agent benchmark with deterministic evaluators. |
 | HarnessBench | [GitHub](https://github.com/reacher-z/HarnessBench) | [![star](https://img.shields.io/badge/star-54-f4b400?style=flat-square)](https://github.com/reacher-z/HarnessBench) | harness-comparison, browser-agent, benchmark | Benchmark for comparing agent harnesses on the same everyday web tasks with fixed models and per-harness containers. |
+| mint-threejs-qa | [GitHub](https://github.com/mintdotgg/mint-threejs-qa) | [![star](https://img.shields.io/badge/star-MIT-f4b400?style=flat-square)](https://github.com/mintdotgg/mint-threejs-qa) | visual-qa, playwright, threejs, 3d | Open-source headless Playwright visual verification harness for coding agents building Three.js and WebGL 3D scenes, checking multi-angle renders and console/WebGL errors. |
 
 <a id="observability-reliability-operations"></a>
 ### Observability & Reliability Operations
