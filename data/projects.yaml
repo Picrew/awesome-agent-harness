@@ -989,6 +989,20 @@ entries:
   updated_at: '2026-09-18'
   license: Apache-2.0
   why_included: Strong example of a harness runtime built around repairability, rollback, and controlled long-running execution.
+- name: Cowork MCP
+  repo_url: https://github.com/slashman413/cowork
+  category: Harness Architecture & Orchestration
+  summary_en: Self-hosted, local-first multi-agent task queue and native MCP server coordinating Claude Code, Codex, Gemini CLI, Cursor, and local LLMs with rate-limit fallback chains, artifact isolation, and a live web dashboard.
+  summary_zh: 开源自托管、本地优先的多智能体任务队列与原生 MCP 服务器，支持 Claude Code、Codex、Gemini CLI、Cursor 与本地 LLM 协同调度、限流回退链、产物隔离与实时 Web 仪表板。
+  tags:
+  - mcp
+  - orchestration
+  - fallback-chains
+  - self-hosted
+  stars_snapshot: 10
+  updated_at: '2026-12-09'
+  license: MIT
+  why_included: Implements a concrete local-first multi-agent harness around an MCP task queue, rate-limit-aware fallback chains, per-task artifact isolation, goal decomposition, and inspectable web/SSE execution logs.
 - name: Graphify
   repo_url: https://github.com/Graphify-Labs/graphify
   category: Context & Working-State Engineering
