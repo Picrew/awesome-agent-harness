@@ -2814,6 +2814,22 @@ entries:
   license: Apache-2.0
   why_included: README explicitly frames HarnessBench as a benchmark for comparing agent harnesses, fixing the base model
     while varying harnesses, containers, and leaderboard outputs.
+- name: RIFT
+  repo_url: https://github.com/JunhaoWu7/RIFT
+  category: Evaluation Harnesses & Benchmarks
+  summary_en: Containerized coding-agent benchmark for interactive scene reconstruction, with frozen submissions, offline
+    code rebuilds, and physics-based evaluation across three simulators.
+  summary_zh: 面向交互场景重建的容器化编程代理基准，提供提交封存、离线代码重建及跨三个仿真器的物理交互评测。
+  tags:
+  - benchmark
+  - coding-agent
+  - simulation
+  - reproducibility
+  stars_snapshot: 7
+  updated_at: '2026-12-09'
+  license: Apache-2.0
+  why_included: Provides an implemented agent execution and evaluation workflow with task isolation, checkpoints, frozen submissions,
+    and separate submitted-scene and offline-rebuild scoring.
 - name: Langfuse
   repo_url: https://github.com/langfuse/langfuse
   category: Observability & Reliability Operations
