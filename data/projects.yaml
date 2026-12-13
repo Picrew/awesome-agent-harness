@@ -2814,6 +2814,19 @@ entries:
   license: Apache-2.0
   why_included: README explicitly frames HarnessBench as a benchmark for comparing agent harnesses, fixing the base model
     while varying harnesses, containers, and leaderboard outputs.
+- name: Agent CI MCP Server
+  repo_url: https://github.com/rxlee123/agent-ci-mcp-server
+  category: Evaluation Harnesses & Benchmarks
+  summary_en: Offline MCP server exposing four deterministic CI checks for agents - golden eval regression, cost/retry audit, RAG retrieval scoring and MCP manifest lint - locally or in a pipeline.
+  summary_zh: 离线 MCP 服务器，提供四项确定性的 agent CI 检查：黄金评测回归、成本/重试审计、RAG 检索打分与 MCP manifest 静态检查，可在本地或流水线中运行。
+  tags:
+  - eval
+  - ci
+  - mcp
+  stars_snapshot: 0
+  updated_at: '2026-12-13'
+  license: MIT
+  why_included: Ships the evaluation harness as a callable tool surface (MCP + GHCR image) rather than a library, so the same regression, cost, retrieval and manifest gates run identically in CI and inside a coding agent; zero dependencies and no network calls keep results reproducible.
 - name: Langfuse
   repo_url: https://github.com/langfuse/langfuse
   category: Observability & Reliability Operations
