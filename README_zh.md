@@ -2,9 +2,9 @@
 
 一个面向 **Agent Harness Engineering** 的工程实践清单，优先收录可直接落地的 GitHub 项目。
 
-- 当前条目数: **375**
-- GitHub 条目: **341 (90.9%)**
-- 项目分类 GitHub 占比（不含阅读类）: **336/336 (100.0%)**
+- 当前条目数: **376**
+- GitHub 条目: **342 (91.0%)**
+- 项目分类 GitHub 占比（不含阅读类）: **337/337 (100.0%)**
 - 分类数量: **9**
 - 最近核对日期: **2026-10-08**
 - 语言: [English](./README.md) | [中文](./README_zh.md)
@@ -51,7 +51,7 @@
 
 | 分类 | 条目数 |
 | --- | ---: |
-| Harness Architecture & Orchestration | 66 |
+| Harness Architecture & Orchestration | 67 |
 | Context & Working-State Engineering | 32 |
 | Execution Substrates & Sandboxing | 27 |
 | Protocols, Tool Interfaces & Agent Contracts | 42 |
@@ -100,6 +100,7 @@
 | Go Micro | [GitHub](https://github.com/micro/go-micro) | [![star](https://img.shields.io/badge/star-23068-f4b400?style=flat-square)](https://github.com/micro/go-micro) | go, service-runtime, durable-flows | Go 语言代理 harness 与服务框架，整合模型循环、持久记忆、工具、规划、委派、护栏、服务发现、MCP、A2A 与耐久流程。 |
 | Google ADK (Python) | [GitHub](https://github.com/google/adk-python) | [![star](https://img.shields.io/badge/star-21581-f4b400?style=flat-square)](https://github.com/google/adk-python) | toolkit, deployment, evaluation | 代码优先的工具包，用于构建、评估和部署复杂 AI 代理。 |
 | PydanticAI | [GitHub](https://github.com/pydantic/pydantic-ai) | [![star](https://img.shields.io/badge/star-20070-f4b400?style=flat-square)](https://github.com/pydantic/pydantic-ai) | python, typing, schema | 强调类型与结构化约束的 Python agent 框架，适合稳定化 harness 开发。 |
+| RocketRide | [GitHub](https://github.com/rocketride-org/rocketride-server) | [![star](https://img.shields.io/badge/star-19880-f4b400?style=flat-square)](https://github.com/rocketride-org/rocketride-server) | meta-harness, mcp, runtime | 开源 AI meta-harness，提供 C++ 运行时、Python 与 TypeScript SDK、CLI 和内置 MCP 服务器，可使用任意模型在生产环境中构建、测试并运行 AI 代理与 MCP 工具，无供应商锁定。 |
 | elizaOS | [GitHub](https://github.com/elizaOS/eliza) | [![star](https://img.shields.io/badge/star-19394-f4b400?style=flat-square)](https://github.com/elizaOS/eliza) | agent-os, plugins, benchmarks | 可扩展的代理运行时与操作系统，提供 CLI 脚手架、代理循环、插件、记忆/状态原语、仪表盘、连接器与基准套件。 |
 | Gas Town | [GitHub](https://github.com/gastownhall/gastown) | [![star](https://img.shields.io/badge/star-18127-f4b400?style=flat-square)](https://github.com/gastownhall/gastown) | multi-agent, workspaces, coordination | 面向编码代理的多代理工作区管理器，提供持久工作跟踪、git-backed hooks、交接、监督与合并队列。 |
 | CAMEL | [GitHub](https://github.com/camel-ai/camel) | [![star](https://img.shields.io/badge/star-17747-f4b400?style=flat-square)](https://github.com/camel-ai/camel) | multi-agent, scalability, benchmarks | 面向大规模多代理系统的框架，提供通信、有状态记忆、环境、基准与协作原语。 |

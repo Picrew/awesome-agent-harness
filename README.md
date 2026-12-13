@@ -2,9 +2,9 @@
 
 A curated, implementation-first list of **agent harness engineering** resources, with GitHub projects as the primary focus.
 
-- Total entries: **375**
-- GitHub entries: **341 (90.9%)**
-- GitHub in project categories (excluding readings): **336/336 (100.0%)**
+- Total entries: **376**
+- GitHub entries: **342 (91.0%)**
+- GitHub in project categories (excluding readings): **337/337 (100.0%)**
 - Categories: **9**
 - Last verified: **2026-10-08**
 - Language: [English](./README.md) | [中文](./README_zh.md)
@@ -51,7 +51,7 @@ A curated, implementation-first list of **agent harness engineering** resources,
 
 | Category | Entries |
 | --- | ---: |
-| Harness Architecture & Orchestration | 66 |
+| Harness Architecture & Orchestration | 67 |
 | Context & Working-State Engineering | 32 |
 | Execution Substrates & Sandboxing | 27 |
 | Protocols, Tool Interfaces & Agent Contracts | 42 |
@@ -100,6 +100,7 @@ Notes:
 | Go Micro | [GitHub](https://github.com/micro/go-micro) | [![star](https://img.shields.io/badge/star-23068-f4b400?style=flat-square)](https://github.com/micro/go-micro) | go, service-runtime, durable-flows | Go agent harness and service framework combining model loops, durable memory, tools, planning, delegation, guardrails, service discovery, MCP, A2A, and durable flows. |
 | Google ADK (Python) | [GitHub](https://github.com/google/adk-python) | [![star](https://img.shields.io/badge/star-21581-f4b400?style=flat-square)](https://github.com/google/adk-python) | toolkit, deployment, evaluation | Code-first toolkit to build, evaluate, and deploy advanced AI agents. |
 | PydanticAI | [GitHub](https://github.com/pydantic/pydantic-ai) | [![star](https://img.shields.io/badge/star-20070-f4b400?style=flat-square)](https://github.com/pydantic/pydantic-ai) | python, typing, schema | Type-safe Python framework for agents with strong schema contracts and tooling. |
+| RocketRide | [GitHub](https://github.com/rocketride-org/rocketride-server) | [![star](https://img.shields.io/badge/star-19880-f4b400?style=flat-square)](https://github.com/rocketride-org/rocketride-server) | meta-harness, mcp, runtime | Open source AI meta-harness with a C++ runtime, Python and TypeScript SDKs, a CLI and a built-in MCP server to build, test and run AI agents and MCP tools in production, with any model and no vendor lock-in. |
 | elizaOS | [GitHub](https://github.com/elizaOS/eliza) | [![star](https://img.shields.io/badge/star-19394-f4b400?style=flat-square)](https://github.com/elizaOS/eliza) | agent-os, plugins, benchmarks | Extensible agent runtime and operating system with CLI scaffolding, agent loop, plugins, memory/state primitives, dashboards, connectors, and benchmark suites. |
 | Gas Town | [GitHub](https://github.com/gastownhall/gastown) | [![star](https://img.shields.io/badge/star-18127-f4b400?style=flat-square)](https://github.com/gastownhall/gastown) | multi-agent, workspaces, coordination | Multi-agent workspace manager for coordinating coding agents with persistent work tracking, git-backed hooks, handoffs, supervision, and merge queues. |
 | CAMEL | [GitHub](https://github.com/camel-ai/camel) | [![star](https://img.shields.io/badge/star-17747-f4b400?style=flat-square)](https://github.com/camel-ai/camel) | multi-agent, scalability, benchmarks | Multi-agent framework for large-scale agent systems with communication, stateful memory, environments, benchmarks, and coordination primitives. |

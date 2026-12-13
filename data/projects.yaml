@@ -989,6 +989,21 @@ entries:
   updated_at: '2026-09-18'
   license: Apache-2.0
   why_included: Strong example of a harness runtime built around repairability, rollback, and controlled long-running execution.
+- name: RocketRide
+  repo_url: https://github.com/rocketride-org/rocketride-server
+  category: Harness Architecture & Orchestration
+  summary_en: Open source AI meta-harness with a C++ runtime, Python and TypeScript SDKs, a CLI and a built-in MCP server to
+    build, test and run AI agents and MCP tools in production, with any model and no vendor lock-in.
+  summary_zh: 开源 AI meta-harness，提供 C++ 运行时、Python 与 TypeScript SDK、CLI 和内置 MCP 服务器，可使用任意模型在生产环境中构建、测试并运行 AI 代理与 MCP 工具，无供应商锁定。
+  tags:
+  - meta-harness
+  - mcp
+  - runtime
+  stars_snapshot: 19880
+  updated_at: '2026-12-12'
+  license: MIT
+  why_included: README documents a C++ runtime, Python and TypeScript SDKs, a CLI and a built-in MCP server for building and
+    running agents, with model providers as swappable nodes and local models through Ollama.
 - name: Graphify
   repo_url: https://github.com/Graphify-Labs/graphify
   category: Context & Working-State Engineering
