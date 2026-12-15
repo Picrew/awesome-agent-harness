@@ -1,7 +1,7 @@
 catalog:
   title_en: Awesome Agent Harness
   title_zh: Awesome Agent Harness
-  last_verified: '2026-10-08'
+  last_verified: '2026-12-15'
   description_en: Curated implementation-first list for agent harness engineering.
   description_zh: 面向 Agent Harness Engineering 的工程实践清单。
 categories:
@@ -989,6 +989,25 @@ entries:
   updated_at: '2026-09-18'
   license: Apache-2.0
   why_included: Strong example of a harness runtime built around repairability, rollback, and controlled long-running execution.
+- name: AssistIO
+  repo_url: https://github.com/raxiomlab/assistio
+  category: Harness Architecture & Orchestration
+  summary_en: Local-first AI workspace with a tool-using agent loop, approval gates, persistent memory, background tasks,
+    sub-agent delegation, and cross-device sync (proprietary).
+  summary_zh: 本地优先的 AI 工作区，提供使用工具的代理循环、审批门禁、持久记忆、后台任务、子代理委派与跨设备同步（专有软件）。
+  tags:
+  - agent-workspace
+  - orchestration
+  - approval-gates
+  - persistent-memory
+  - mcp
+  - local-first
+  stars_snapshot: 4
+  updated_at: '2026-12-15'
+  license: NOASSERTION
+  why_included: Public README and docs describe the agent loop, tool approval gates, persistent memory, background tasks,
+    sub-agent delegation, and MCP support. The repo publishes docs and releases; application source is proprietary and not
+    public.
 - name: Graphify
   repo_url: https://github.com/Graphify-Labs/graphify
   category: Context & Working-State Engineering
