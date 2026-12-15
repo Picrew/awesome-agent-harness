@@ -1819,6 +1819,22 @@ entries:
   updated_at: '2026-03-24'
   license: none
   why_included: Shows environment packaging patterns for reproducible evaluations.
+- name: ZAL (ZeroLog Agent Language)
+  repo_url: https://github.com/ZerologCH/zal
+  category: Execution Substrates & Sandboxing
+  summary_en: Typed agent workflow language and Rust VM/Cranelift substrate with compile-time capability/`Secret<T>` checks,
+    budgets, and JSONL replay.
+  summary_zh: 静态类型代理工作流语言与 Rust 虚拟机/Cranelift 基座，支持编译期能力与 `Secret<T>` 泄漏检查、嵌套预算及 JSONL 持久日志重放。
+  tags:
+  - agent-language
+  - capabilities
+  - durable-execution
+  - cranelift
+  stars_snapshot: 1
+  updated_at: '2026-12-09'
+  license: BSL-1.1
+  why_included: Documents pre-execution capability/effect/`Secret<T>` checking, append-only JSONL JournalStore replay,
+    benchmarks/ parity tests, and a 31-task offline agent-eval suite (v0.4.0-dev; BSL-1.1 source-available).
 - name: Anthropic Agent Skills
   repo_url: https://github.com/anthropics/skills
   category: Protocols, Tool Interfaces & Agent Contracts
