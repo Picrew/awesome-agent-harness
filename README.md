@@ -2,8 +2,8 @@
 
 A curated, implementation-first list of **agent harness engineering** resources, with GitHub projects as the primary focus.
 
-- Total entries: **375**
-- GitHub entries: **341 (90.9%)**
+- Total entries: **377**
+- GitHub entries: **341 (90.5%)**
 - GitHub in project categories (excluding readings): **336/336 (100.0%)**
 - Categories: **9**
 - Last verified: **2026-10-08**
@@ -59,7 +59,7 @@ A curated, implementation-first list of **agent harness engineering** resources,
 | Observability & Reliability Operations | 21 |
 | Guardrails, Security & Governance | 27 |
 | Reference Harness Implementations | 92 |
-| Essential Readings & Ecosystem Maps | 39 |
+| Essential Readings & Ecosystem Maps | 41 |
 
 ## Catalog
 
@@ -464,6 +464,8 @@ Notes:
 | awesome-harness-engineering | [GitHub](https://github.com/walkinglabs/awesome-harness-engineering) | [![star](https://img.shields.io/badge/star-4116-f4b400?style=flat-square)](https://github.com/walkinglabs/awesome-harness-engineering) | awesome-list, curation, harness | Curated list focused on harness engineering articles, benchmarks, and implementations. |
 | 12 Factor Agents | [Reference](https://www.humanlayer.dev/blog/12-factor-agents) | - | reading, operations, principles | Operations-oriented principles for building maintainable production agents. |
 | Agent Frameworks, Runtimes, and Harnesses, oh my! | [Reference](https://blog.langchain.com/agent-frameworks-runtimes-and-harnesses-oh-my/) | - | reading, langchain, architecture | Clear decomposition of framework vs runtime vs harness responsibilities. |
+| AI Agent Bench (aiagentbench.com) | [Reference](https://aiagentbench.com/) | - | benchmark, harness, observatory | Independent, non-commercial meta-benchmark observatory aggregating primary-source late-2026 agent evaluations (ShellBench 5-harness matrix across OpenClaw/Pi/Hermes/Codex/Claude Code, Terminal-Bench 4.1, SWE-bench Pro Public vs. Private, OSWorld, and tau-knowledge) with harness attribution and per-run cost. |
+| AI Agent Directory (aiagentdir.com) | [Reference](https://aiagentdir.com/) | - | directory, harness, ecosystem-map | Independent, non-commercial directory and harness field guide comparing 41 current AI agents and harnesses (OpenClaw, Claude Code, Codex CLI, OpenAI Dots, Claude Duet, Meta Muse, Cursor, Antigravity) with honest pros, cons, MCP/AGENTS.md support, and JSON / llms.txt exports. |
 | An open-source spec for Codex orchestration: Symphony. | [Reference](https://openai.com/index/open-source-codex-orchestration-symphony/) | - | reading, openai, orchestration | OpenAI's orchestration write-up on turning issue trackers into always-on control planes for coding agents. |
 | Building a safe, effective sandbox to enable Codex on Windows | [Reference](https://openai.com/index/building-codex-windows-sandbox/) | - | reading, openai, sandboxing | OpenAI's implementation report on enforcing filesystem and network boundaries for Codex on Windows with restricted tokens, SIDs, and a dedicated command runner. |
 | Building Effective AI Agents | [Reference](https://www.anthropic.com/engineering/building-effective-agents) | - | reading, anthropic, agents | Anthropic's practical guidance on when to use workflows vs. autonomous agents and how to structure them. |

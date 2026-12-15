@@ -2,8 +2,8 @@
 
 一个面向 **Agent Harness Engineering** 的工程实践清单，优先收录可直接落地的 GitHub 项目。
 
-- 当前条目数: **375**
-- GitHub 条目: **341 (90.9%)**
+- 当前条目数: **377**
+- GitHub 条目: **341 (90.5%)**
 - 项目分类 GitHub 占比（不含阅读类）: **336/336 (100.0%)**
 - 分类数量: **9**
 - 最近核对日期: **2026-10-08**
@@ -59,7 +59,7 @@
 | Observability & Reliability Operations | 21 |
 | Guardrails, Security & Governance | 27 |
 | Reference Harness Implementations | 92 |
-| Essential Readings & Ecosystem Maps | 39 |
+| Essential Readings & Ecosystem Maps | 41 |
 
 ## 项目清单
 
@@ -464,6 +464,8 @@
 | awesome-harness-engineering | [GitHub](https://github.com/walkinglabs/awesome-harness-engineering) | [![star](https://img.shields.io/badge/star-4116-f4b400?style=flat-square)](https://github.com/walkinglabs/awesome-harness-engineering) | awesome-list, curation, harness | 聚焦 harness engineering 的精选清单，覆盖文章、基准与实现。 |
 | 12 Factor Agents | [Reference](https://www.humanlayer.dev/blog/12-factor-agents) | - | reading, operations, principles | 面向生产代理可维护性的运维原则总结。 |
 | Agent Frameworks, Runtimes, and Harnesses, oh my! | [Reference](https://blog.langchain.com/agent-frameworks-runtimes-and-harnesses-oh-my/) | - | reading, langchain, architecture | 清晰拆解 framework、runtime 与 harness 的职责边界。 |
+| AI Agent Bench (aiagentbench.com) | [Reference](https://aiagentbench.com/) | - | benchmark, harness, observatory | 独立非商业 AI 代理元基准观测站，汇总 ShellBench（OpenClaw/Pi/Hermes/Codex/Claude Code 五框架矩阵）、Terminal-Bench 4.1、SWE-bench Pro 公开/私有集对比、OSWorld 与 tau-knowledge 的一手评测数据，并标注框架归因与单次成本。 |
+| AI Agent Directory (aiagentdir.com) | [Reference](https://aiagentdir.com/) | - | directory, harness, ecosystem-map | 独立非商业 AI 代理与框架目录，对比 41 款主流 AI 代理与执行框架（OpenClaw、Claude Code、Codex CLI、OpenAI Dots、Claude Duet、Meta Muse、Cursor、Antigravity 等）的优缺点、MCP/AGENTS.md 支持情况，并提供 JSON 与 llms.txt 导出。 |
 | An open-source spec for Codex orchestration: Symphony. | [Reference](https://openai.com/index/open-source-codex-orchestration-symphony/) | - | reading, openai, orchestration | OpenAI 对编排层的实践拆解，介绍如何把 issue 跟踪器变成面向编码代理的常驻控制平面。 |
 | Building a safe, effective sandbox to enable Codex on Windows | [Reference](https://openai.com/index/building-codex-windows-sandbox/) | - | reading, openai, sandboxing | OpenAI 对 Codex Windows 沙箱的实现复盘，介绍如何借助受限令牌、SID 与专用命令执行器强制实施文件系统和网络边界。 |
 | Building Effective AI Agents | [Reference](https://www.anthropic.com/engineering/building-effective-agents) | - | reading, anthropic, agents | Anthropic 关于何时使用工作流或自治代理以及如何组织系统的实践指南。 |
