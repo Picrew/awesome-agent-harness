@@ -989,6 +989,23 @@ entries:
   updated_at: '2026-09-18'
   license: Apache-2.0
   why_included: Strong example of a harness runtime built around repairability, rollback, and controlled long-running execution.
+  - name: Watchman
+  repo_url: https://github.com/incordai/Watchman
+  category: Harness Architecture & Orchestration
+  summary_en: Local-first cross-agent harness with multi-model orchestration, persistent project memory, execution guards, automated auditing, context optimization, and headless SDKs.
+  summary_zh: 本地优先的跨代理 harness，提供多模型编排、持久化项目记忆、执行护栏、自动审计、上下文优化及无界面 SDK。
+  tags:
+  - multi-agent
+  - orchestration
+  - memory
+  - model-routing
+  - guardrails
+  - auditing
+  - local-first
+  stars_snapshot: 17
+  updated_at: '2026-12-15'
+  license: Apache-2.0
+  why_included: Provides a shared harness across existing coding agents with persistent structured memory, intelligent model routing, execution governance, verification pipelines, and publicly available reproducible benchmarks.
 - name: Graphify
   repo_url: https://github.com/Graphify-Labs/graphify
   category: Context & Working-State Engineering
