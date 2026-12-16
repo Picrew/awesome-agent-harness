@@ -4801,6 +4801,23 @@ entries:
   license: Apache-2.0
   why_included: README expands Utah as Universally Triggered Agent Harness and documents durable LLM/tool steps, retries,
     singleton concurrency, cancellation, channels, and local worker operation.
+- name: CADground
+  repo_url: https://github.com/flatlogic/cadground
+  category: Reference Harness Implementations
+  summary_en: Open-source 3D agent harness for inspecting real-world scans, measuring captured geometry and reconstructing
+    editable CAD with a virtual drone.
+  summary_zh: 面向真实世界扫描的开源 3D 智能体框架，通过虚拟无人机检查场景、测量几何并重建可编辑的 CAD 模型。
+  tags:
+  - 3d
+  - point-cloud
+  - cad
+  - mcp
+  - spatial-tools
+  stars_snapshot: 136
+  updated_at: '2026-12-16'
+  license: GPL-3.0-only
+  why_included: Provides a persistent 3D workspace and agent-controlled viewpoints, screenshots and measurements, so an agent
+    can inspect a scan, edit CAD geometry and verify the result against the same source.
 - name: awesome-claude-code
   repo_url: https://github.com/hesreallyhim/awesome-claude-code
   category: Essential Readings & Ecosystem Maps
