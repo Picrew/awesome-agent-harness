@@ -1683,6 +1683,19 @@ entries:
   updated_at: '2026-09-18'
   license: Apache-2.0
   why_included: Primary open-source desktop sandbox substrate for harnesses that need isolated GUI execution.
+- name: TestMu Embody
+  repo_url: https://github.com/LambdaTest/embody
+  category: Execution Substrates & Sandboxing
+  summary_en: Hosted machines that agents lease by the minute over one MCP server (macOS with Xcode, iOS Simulator, Linux desktop, Android emulator, real Android phones and real iPhones); the repo holds docs, agent skills and the issue tracker.
+  summary_zh: 智能体通过一个托管 MCP 服务器按分钟租用的真实机器（带 Xcode 的 macOS、iOS 模拟器、Linux 桌面、Android 模拟器、真实 Android 手机和真实 iPhone）；仓库包含文档、Agent Skills 和问题跟踪。
+  tags:
+  - device-cloud
+  - computer-use
+  - mcp
+  stars_snapshot: 5
+  updated_at: '2026-12-16'
+  license: Apache-2.0
+  why_included: Execution substrate for harnesses whose agents need a real phone, a Mac or a Linux desktop rather than a code-only container; the hosted service is closed source and the repo is docs and skills.
 - name: OSS-Fuzz Gen
   repo_url: https://github.com/google/oss-fuzz-gen
   category: Execution Substrates & Sandboxing
