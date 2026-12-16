@@ -5329,3 +5329,16 @@ entries:
   updated_at: '2025-01-01'
   license: n/a
   why_included: High-signal practitioner framing for harness-first implementation.
+- name: AgentBox (madarco)
+  repo_url: https://github.com/madarco/agentbox
+  category: Execution Substrates & Sandboxing
+  summary_en: Run Claude Code, Codex or any agent in parallel, in isolated boxes that work as you, with your skills, memories and subscription. On your Mac (Docker or VMs) or in the cloud (Hetzner, DigitalOcean, Daytona, Vercel Sandbox, E2B).
+  summary_zh: 并行运行 Claude Code、Codex 或任意代理，每个代理在独立的沙箱盒子中以你的身份工作，带上你的技能、记忆和订阅。可运行在你的 Mac（Docker 或虚拟机）或云端（Hetzner、DigitalOcean、Daytona、Vercel Sandbox、E2B）。
+  tags:
+  - sandbox
+  - parallel
+  - claude-code
+  stars_snapshot: 600
+  updated_at: '2026-12-16'
+  license: MIT
+  why_included: Isolates each coding agent in its own box (container or VM) with one git branch per box, while git credentials and push approval stay on the host.
