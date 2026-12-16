@@ -1,4 +1,5 @@
 # Awesome Agent Harness
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Local Rust MCP server and Chrome MV3 extension for driving your signed-in Chrome and desktop apps in the background.
 
 A curated, implementation-first list of **agent harness engineering** resources, with GitHub projects as the primary focus.
 
