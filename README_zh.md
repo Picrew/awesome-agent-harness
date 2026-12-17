@@ -2,9 +2,9 @@
 
 一个面向 **Agent Harness Engineering** 的工程实践清单，优先收录可直接落地的 GitHub 项目。
 
-- 当前条目数: **375**
-- GitHub 条目: **341 (90.9%)**
-- 项目分类 GitHub 占比（不含阅读类）: **336/336 (100.0%)**
+- 当前条目数: **376**
+- GitHub 条目: **342 (91.0%)**
+- 项目分类 GitHub 占比（不含阅读类）: **337/337 (100.0%)**
 - 分类数量: **9**
 - 最近核对日期: **2026-10-08**
 - 语言: [English](./README.md) | [中文](./README_zh.md)
@@ -51,7 +51,7 @@
 
 | 分类 | 条目数 |
 | --- | ---: |
-| Harness Architecture & Orchestration | 66 |
+| Harness Architecture & Orchestration | 67 |
 | Context & Working-State Engineering | 32 |
 | Execution Substrates & Sandboxing | 27 |
 | Protocols, Tool Interfaces & Agent Contracts | 42 |
@@ -127,6 +127,7 @@
 | Docker Agent | [GitHub](https://github.com/docker/docker-agent) | [![star](https://img.shields.io/badge/star-3337-f4b400?style=flat-square)](https://github.com/docker/docker-agent) | docker, runtime, container | 强调容器原生执行的 agent 构建与运行时栈。 |
 | NeMo Agent Toolkit | [GitHub](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | [![star](https://img.shields.io/badge/star-2636-f4b400?style=flat-square)](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | multi-agent, optimization, toolkit | 用于连接与优化多代理协作的开源工具包。 |
 | Apache Burr | [GitHub](https://github.com/apache/burr) | [![star](https://img.shields.io/badge/star-2553-f4b400?style=flat-square)](https://github.com/apache/burr) | state-machine, persistence, tracing | 面向决策型代理和 LLM 应用的状态机框架，提供持久化、遥测 UI、追踪与框架无关执行。 |
+| zeroshot | [GitHub](https://github.com/the-open-engine/zeroshot) | [![star](https://img.shields.io/badge/star-2400-f4b400?style=flat-square)](https://github.com/the-open-engine/zeroshot) | graph, coding-agent, review | 基于有向循环图的元工厂，以代码构建任意软件工厂，运行在你的 Claude 订阅之上。 |
 | AX | [GitHub](https://github.com/google/ax) | [![star](https://img.shields.io/badge/star-2358-f4b400?style=flat-square)](https://github.com/google/ax) | distributed-runtime, isolated-actors, policy | Google 的分布式 agent runtime，用于协调代理循环、隔离 actor、事件日志、审计与策略控制。 |
 | Shannon | [GitHub](https://github.com/Kocoro-lab/Shannon) | [![star](https://img.shields.io/badge/star-2259-f4b400?style=flat-square)](https://github.com/Kocoro-lab/Shannon) | multi-agent, temporal, sandbox | 面向生产的多代理编排框架，集成 Temporal 工作流、WASI 沙箱、OPA 审批、token 预算与 OpenTelemetry 追踪。 |
 | tRPC-Agent-Go | [GitHub](https://github.com/trpc-group/trpc-agent-go) | [![star](https://img.shields.io/badge/star-1810-f4b400?style=flat-square)](https://github.com/trpc-group/trpc-agent-go) | go, graph-workflows, observability | 面向生产代理系统的 Go 框架，提供图工作流、工具、记忆、评测、协议集成与 OpenTelemetry 可观测性。 |
