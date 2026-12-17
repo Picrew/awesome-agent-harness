@@ -5329,3 +5329,18 @@ entries:
   updated_at: '2025-01-01'
   license: n/a
   why_included: High-signal practitioner framing for harness-first implementation.
+- name: zeroshot
+  repo_url: https://github.com/the-open-engine/zeroshot
+  category: Harness Architecture & Orchestration
+  summary_en: Directed cyclic graph-based meta-factory for building any software factory as code, running on top of your Claude
+    subscription.
+  summary_zh: 基于有向循环图的元工厂，以代码构建任意软件工厂，运行在你的 Claude 订阅之上。
+  tags:
+  - graph
+  - coding-agent
+  - review
+  stars_snapshot: 2400
+  updated_at: '2026-12-17'
+  license: MIT
+  why_included: README documents graphs that define which agents write a change, which review it in parallel, and where rejections
+    loop back for repair, with Claude Code, Codex, Copilot CLI, Pi, Antigravity, OpenCode and Hermes as step runtimes.

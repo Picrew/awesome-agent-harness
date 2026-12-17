@@ -2,9 +2,9 @@
 
 A curated, implementation-first list of **agent harness engineering** resources, with GitHub projects as the primary focus.
 
-- Total entries: **375**
-- GitHub entries: **341 (90.9%)**
-- GitHub in project categories (excluding readings): **336/336 (100.0%)**
+- Total entries: **376**
+- GitHub entries: **342 (91.0%)**
+- GitHub in project categories (excluding readings): **337/337 (100.0%)**
 - Categories: **9**
 - Last verified: **2026-10-08**
 - Language: [English](./README.md) | [中文](./README_zh.md)
@@ -51,7 +51,7 @@ A curated, implementation-first list of **agent harness engineering** resources,
 
 | Category | Entries |
 | --- | ---: |
-| Harness Architecture & Orchestration | 66 |
+| Harness Architecture & Orchestration | 67 |
 | Context & Working-State Engineering | 32 |
 | Execution Substrates & Sandboxing | 27 |
 | Protocols, Tool Interfaces & Agent Contracts | 42 |
@@ -127,6 +127,7 @@ Notes:
 | Docker Agent | [GitHub](https://github.com/docker/docker-agent) | [![star](https://img.shields.io/badge/star-3337-f4b400?style=flat-square)](https://github.com/docker/docker-agent) | docker, runtime, container | Agent builder and runtime stack emphasizing container-native execution. |
 | NeMo Agent Toolkit | [GitHub](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | [![star](https://img.shields.io/badge/star-2636-f4b400?style=flat-square)](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | multi-agent, optimization, toolkit | Open toolkit for connecting and optimizing teams of AI agents. |
 | Apache Burr | [GitHub](https://github.com/apache/burr) | [![star](https://img.shields.io/badge/star-2553-f4b400?style=flat-square)](https://github.com/apache/burr) | state-machine, persistence, tracing | State-machine framework for decision-making agents and LLM apps with persistence, telemetry UI, tracing, and framework-agnostic execution. |
+| zeroshot | [GitHub](https://github.com/the-open-engine/zeroshot) | [![star](https://img.shields.io/badge/star-2400-f4b400?style=flat-square)](https://github.com/the-open-engine/zeroshot) | graph, coding-agent, review | Directed cyclic graph-based meta-factory for building any software factory as code, running on top of your Claude subscription. |
 | AX | [GitHub](https://github.com/google/ax) | [![star](https://img.shields.io/badge/star-2358-f4b400?style=flat-square)](https://github.com/google/ax) | distributed-runtime, isolated-actors, policy | Google's distributed agent runtime for coordinating agent loops, isolated actors, event logging, auditing, and policy. |
 | Shannon | [GitHub](https://github.com/Kocoro-lab/Shannon) | [![star](https://img.shields.io/badge/star-2259-f4b400?style=flat-square)](https://github.com/Kocoro-lab/Shannon) | multi-agent, temporal, sandbox | Production-oriented multi-agent orchestration framework with Temporal workflows, WASI sandboxing, OPA approvals, token budgets, and OpenTelemetry tracing. |
 | tRPC-Agent-Go | [GitHub](https://github.com/trpc-group/trpc-agent-go) | [![star](https://img.shields.io/badge/star-1810-f4b400?style=flat-square)](https://github.com/trpc-group/trpc-agent-go) | go, graph-workflows, observability | Go framework for production agent systems with graph workflows, tools, memory, evaluation, protocols, and OpenTelemetry observability. |
