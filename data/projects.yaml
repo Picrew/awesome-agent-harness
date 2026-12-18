@@ -5329,3 +5329,20 @@ entries:
   updated_at: '2025-01-01'
   license: n/a
   why_included: High-signal practitioner framing for harness-first implementation.
+- name: CrewBee
+  repo_url: https://github.com/CrewBeeLab/CrewBee
+  category: Harness Architecture & Orchestration
+  summary_en: MIT-licensed Agent Team definition and task execution system (starting with OpenCode 1.x and 2.x) that defines
+    multi-agent collaboration topologies as reusable 4-file Team assets, running isolated agent contexts in parallel across
+    build, research, and multi-angle review constraints to trade tokens for higher project quality.
+  summary_zh: MIT 开源的 Agent Team 定义与任务执行系统（优先落地 OpenCode 1.x/2.x），管理队内多 Agent 协作定义并复用 4 文件 Team 资产，以多独立上下文多视角并行推进构建与研究、多维度约束任务质量，实现用 Token 换取更高项目质量。
+  tags:
+  - agent-teams
+  - multi-agent-orchestration
+  - opencode
+  stars_snapshot: 25
+  updated_at: '2026-12-14'
+  license: MIT
+  why_included: README documents Agent Team definition and multi-agent collaboration contracts (team.manifest.yaml, team.policy.yaml,
+    *.agent.md, TEAM.md), per-artifact partial overrides, parallel isolated exploration/research/review contexts, and one-command
+    OpenCode V1/V2 execution (npx crewbee@latest setup --with-opencode).
