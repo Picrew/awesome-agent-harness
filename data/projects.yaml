@@ -5329,3 +5329,16 @@ entries:
   updated_at: '2025-01-01'
   license: n/a
   why_included: High-signal practitioner framing for harness-first implementation.
+- name: quorumproof-verify
+  repo_url: https://github.com/Quorum-Proof/quorumproof-verify
+  category: Guardrails, Security & Governance
+  summary_en: MIT-licensed offline Python 3.10+ CLI and zero-egress stdio MCP server for deterministic release-evidence verification, symlink-safe SHA-256/Ed25519 manifest checks, .NET vs SQL Server decimal rounding tie-outs, and multiset duplicate-row reconciliation.
+  summary_zh: MIT 许可的离线 Python 3.10+ CLI 与零外联本地 stdio MCP 服务器，用于确定性发布证据校验、防符号链接穿越的 SHA-256/Ed25519 清单校验、.NET 与 SQL Server 十进制舍入对账及多重集重复行核对。
+  tags:
+  - verification
+  - mcp
+  - guardrails
+  stars_snapshot: 0
+  updated_at: '2026-12-18'
+  license: MIT
+  why_included: Provides a stdlib-only offline verification boundary and local stdio MCP server (plus Codex/Claude Code plugin manifests) so coding-agent harnesses can verify release artifacts and numerical tie-outs deterministically instead of self-grading.
