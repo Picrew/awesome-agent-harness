@@ -4801,6 +4801,19 @@ entries:
   license: Apache-2.0
   why_included: README expands Utah as Universally Triggered Agent Harness and documents durable LLM/tool steps, retries,
     singleton concurrency, cancellation, channels, and local worker operation.
+- name: Ergo
+  repo_url: https://github.com/tudor-22/Ergo
+  category: Reference Harness Implementations
+  summary_en: Local-first desktop AI workspace for chat, coding, deep research and browser automation, running local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers with computer use, persistent memory and MCP support.
+  summary_zh: 本地优先的桌面 AI 工作台，覆盖对话、编码、深度研究与浏览器自动化，可运行本地 LLM（Ollama、LM Studio、llama.cpp、vLLM）或接入云端模型，内置计算机操作、持久记忆与 MCP 支持。
+  tags:
+    - local-first
+    - desktop
+    - computer-use
+  stars_snapshot: 0
+  updated_at: '2026-12-19'
+  license: Apache-2.0
+  why_included: README documents a complete local-first agent harness with browser and computer use, persistent memory, MCP integration and both local and cloud model backends on macOS.
 - name: awesome-claude-code
   repo_url: https://github.com/hesreallyhim/awesome-claude-code
   category: Essential Readings & Ecosystem Maps
