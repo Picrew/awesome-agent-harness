@@ -5329,3 +5329,17 @@ entries:
   updated_at: '2025-01-01'
   license: n/a
   why_included: High-signal practitioner framing for harness-first implementation.
+- name: BLACKICE
+  repo_url: https://github.com/MoonlightClarity/BLACKICE
+  category: Harness Architecture & Orchestration
+  summary_en: Open-source Windows AI desktop agentic harness with a contained Chromium browser, autonomous multi-turn Goals, Prompt Gateway wire inspection, Draw SVG studio, structured Analysis workbench, and bidirectional MCP.
+  summary_zh: 开源 Windows AI 桌面代理框架，内置隔离 Chromium 浏览器、多轮自主 Goals、Prompt Gateway 线缆级观测、Draw SVG 工作室、结构化分析工作台与双向 MCP 桥接。
+  tags:
+  - desktop-harness
+  - mcp
+  - browser-workspace
+  - local-llm
+  stars_snapshot: 13
+  updated_at: '2026-12-20'
+  license: Apache-2.0
+  why_included: Complete local-first Windows agentic harness combining human-in-the-loop contained browsing, wire-trace inspection, structured ICD-203 analysis, and bidirectional MCP across local, CLI, and cloud models.
