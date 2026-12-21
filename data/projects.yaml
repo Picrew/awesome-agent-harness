@@ -3101,6 +3101,21 @@ entries:
   license: MIT
   why_included: README describes an open system that traces coding-agent rollouts, distills failures, and applies auditable
     edits to prompts, tools, middleware, skills, subagents, and memory.
+- name: traceroot
+  repo_url: https://github.com/traceroot-ai/traceroot
+  category: Observability & Reliability Operations
+  summary_en: Open-source platform that traces agent model and tool calls, flags failing production runs with LLM-judge detectors,
+    and runs evals against datasets.
+  summary_zh: 开源平台，追踪代理的模型与工具调用，用 LLM 评判检测器标记失败的生产运行，并基于数据集运行评测。
+  tags:
+  - tracing
+  - monitoring
+  - evaluation
+  stars_snapshot: 1698
+  updated_at: '2026-12-21'
+  license: NOASSERTION
+  why_included: README documents Python and TypeScript tracing SDKs, detectors that flag failing production agent runs, evals
+    against datasets, and self-hosting with Docker Compose.
 - name: OmniRoute
   repo_url: https://github.com/diegosouzapw/OmniRoute
   category: Guardrails, Security & Governance
