@@ -1588,6 +1588,20 @@ entries:
   license: Apache-2.0
   why_included: README positions Microsandbox as an agent-ready computer with lightweight VMs, long-running sessions, skills,
     and MCP integration.
+- name: BoxLite
+  repo_url: https://github.com/boxlite-ai/boxlite
+  category: Execution Substrates & Sandboxing
+  summary_en: Embeddable micro-VM runtime for agents; each box runs an OCI image in its own VM with persistent disk, locally or on a managed cloud.
+  summary_zh: 可嵌入的 micro-VM 运行时，每个 box 在独立虚拟机中运行 OCI 镜像并保留持久磁盘，可本地运行也可托管上云。
+  tags:
+  - sandbox
+  - vm
+  - runtime
+  stars_snapshot: 2775
+  updated_at: '2026-12-21'
+  license: Apache-2.0
+  why_included: README positions BoxLite as a library-embedded micro-VM for AI agents with Python, Node.js, Rust, Go and C SDKs,
+    egress allow-lists, secret injection and boxes that persist across restarts.
 - name: Sandcastle
   repo_url: https://github.com/mattpocock/sandcastle
   category: Execution Substrates & Sandboxing
