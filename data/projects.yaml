@@ -3480,6 +3480,21 @@ entries:
   license: NOASSERTION
   why_included: README explicitly frames Tandem as a runtime authority layer below the model, governing tools, memory, approvals,
     tenant-aware state, artifacts, and audit evidence.
+- name: oxid
+  repo_url: https://github.com/ops0-ai/oxid
+  category: Guardrails, Security & Governance
+  summary_en: Terraform and OpenTofu compatible IaC engine where parallel agents apply with per-resource locks, stale plans
+    are refused, and every run records its initiator and reason.
+  summary_zh: 兼容 Terraform 与 OpenTofu 的 IaC 引擎：多个代理凭按资源划分的锁并行 apply，拒绝过期计划，并记录每次运行的发起者与原因。
+  tags:
+  - infrastructure-as-code
+  - locking
+  - audit
+  stars_snapshot: 78
+  updated_at: '2026-12-21'
+  license: Apache-2.0
+  why_included: README documents per-resource state rows and locks for concurrent agent applies, stale-plan refusal, and run
+    records naming the person, CI job or AI agent that started each run and why.
 - name: OpenClaw
   repo_url: https://github.com/openclaw/openclaw
   category: Reference Harness Implementations
