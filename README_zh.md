@@ -2,9 +2,9 @@
 
 一个面向 **Agent Harness Engineering** 的工程实践清单，优先收录可直接落地的 GitHub 项目。
 
-- 当前条目数: **375**
-- GitHub 条目: **341 (90.9%)**
-- 项目分类 GitHub 占比（不含阅读类）: **336/336 (100.0%)**
+- 当前条目数: **376**
+- GitHub 条目: **342 (91.0%)**
+- 项目分类 GitHub 占比（不含阅读类）: **337/337 (100.0%)**
 - 分类数量: **9**
 - 最近核对日期: **2026-10-08**
 - 语言: [English](./README.md) | [中文](./README_zh.md)
@@ -58,7 +58,7 @@
 | Evaluation Harnesses & Benchmarks | 29 |
 | Observability & Reliability Operations | 21 |
 | Guardrails, Security & Governance | 27 |
-| Reference Harness Implementations | 92 |
+| Reference Harness Implementations | 93 |
 | Essential Readings & Ecosystem Maps | 39 |
 
 ## 项目清单
@@ -415,6 +415,7 @@
 | Aperant | [GitHub](https://github.com/AndyMik90/Aperant) | [![star](https://img.shields.io/badge/star-14563-f4b400?style=flat-square)](https://github.com/AndyMik90/Aperant) | coding-agent, parallel, memory | 自治多代理编码框架，提供并行执行、隔离工作区、质量校验回路与持久记忆。 |
 | Superset | [GitHub](https://github.com/superset-sh/superset) | [![star](https://img.shields.io/badge/star-14415-f4b400?style=flat-square)](https://github.com/superset-sh/superset) | worktrees, desktop, parallel | 基于 worktree 的桌面编排器，可在统一工作区中并行运行并审阅多个 CLI 编码代理。 |
 | IronClaw | [GitHub](https://github.com/nearai/ironclaw) | [![star](https://img.shields.io/badge/star-12623-f4b400?style=flat-square)](https://github.com/nearai/ironclaw) | security, wasm, routines | 安全优先的个人 agent harness，集成 WASM 沙箱、例程调度、工具插件与持久记忆。 |
+| Rakazo | [GitHub](https://github.com/elie222/rakazo) | [![star](https://img.shields.io/badge/star-12444-f4b400?style=flat-square)](https://github.com/elie222/rakazo) | sandboxing, memory, scheduling | 可自托管的常驻代理平台，每个机器人都有自己的记忆、定时任务、已连接应用（含 MCP）、审批关卡，以及带浏览器、终端和桌面的沙箱电脑。 |
 | Agent S | [GitHub](https://github.com/simular-ai/Agent-S) | [![star](https://img.shields.io/badge/star-12331-f4b400?style=flat-square)](https://github.com/simular-ai/Agent-S) | computer-use, gui-agent, evaluation | 开源 computer-use 代理框架，支持 grounding 模型、反思、本地代码执行选项，以及 OSWorld 风格评测。 |
 | Agent Orchestrator | [GitHub](https://github.com/Untrivial-ai/agent-orchestrator) | [![star](https://img.shields.io/badge/star-12215-f4b400?style=flat-square)](https://github.com/Untrivial-ai/agent-orchestrator) | worktrees, parallel, dashboard | 基于 worktree 的并行编码代理编排层，可自治处理 CI 与评审反馈。 |
 | holaOS | [GitHub](https://github.com/holaboss-ai/holaOS) | [![star](https://img.shields.io/badge/star-11329-f4b400?style=flat-square)](https://github.com/holaboss-ai/holaOS) | long-horizon, desktop, durable-state | 面向长时任务的桌面优先 agent environment，整合运行时、记忆、工具、应用与持久状态。 |
