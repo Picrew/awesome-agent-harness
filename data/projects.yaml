@@ -3510,6 +3510,21 @@ entries:
   license: MIT
   why_included: README exposes a complete inspectable agent harness with learning loop, session search, messaging gateway,
     scheduling, and multiple execution backends.
+- name: Rakazo
+  repo_url: https://github.com/elie222/rakazo
+  category: Reference Harness Implementations
+  summary_en: Self-hosted always-on agent platform where each bot gets its own memory, scheduled routines, connected apps (incl.
+    MCP), approval gates, and a sandboxed computer with browser, terminal, and desktop.
+  summary_zh: 可自托管的常驻代理平台，每个机器人都有自己的记忆、定时任务、已连接应用（含 MCP）、审批关卡，以及带浏览器、终端和桌面的沙箱电脑。
+  tags:
+  - sandboxing
+  - memory
+  - scheduling
+  stars_snapshot: 12444
+  updated_at: '2026-12-22'
+  license: Apache-2.0
+  why_included: README documents a self-hostable agent harness with per-bot sandboxed computers, persistent memory, scheduled
+    routines, approval before sending or paying, and support for any model including local ones via Ollama.
 - name: DeepSeek Harness
   repo_url: https://github.com/deepseek-ai/deepseek-harness
   category: Reference Harness Implementations
