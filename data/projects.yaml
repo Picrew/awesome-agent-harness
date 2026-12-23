@@ -1451,6 +1451,21 @@ entries:
   license: MIT
   why_included: README maps concrete code to harness sub-problems including state-machine gates, lifecycle interceptors, context
     recovery across compaction, tool gating, and review loops.
+- name: Handover Kit
+  repo_url: https://github.com/harnaiz-ai/handover-kit
+  category: Context & Working-State Engineering
+  summary_en: Template that lets Claude Code and Codex share one set of instructions, a handover file, and a decision log
+    in the same repository, plus a hook that refuses git commands that lose work.
+  summary_zh: 让 Claude Code 与 Codex 在同一仓库中共用一套指令、交接文件与决策日志的模板，并通过 hook 拒绝会丢失工作的 git 命令。
+  tags:
+  - handover
+  - claude-code
+  - codex
+  stars_snapshot: 0
+  updated_at: '2026-12-23'
+  license: MIT
+  why_included: README documents repo-local shared instructions, a handover and decision log shown at session start, a guard
+    hook connected to both tools, stated limits, and a test suite.
 - name: Daytona
   repo_url: https://github.com/daytonaio/daytona
   category: Execution Substrates & Sandboxing
