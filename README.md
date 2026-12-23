@@ -2,9 +2,9 @@
 
 A curated, implementation-first list of **agent harness engineering** resources, with GitHub projects as the primary focus.
 
-- Total entries: **375**
-- GitHub entries: **341 (90.9%)**
-- GitHub in project categories (excluding readings): **336/336 (100.0%)**
+- Total entries: **376**
+- GitHub entries: **342 (91.0%)**
+- GitHub in project categories (excluding readings): **337/337 (100.0%)**
 - Categories: **9**
 - Last verified: **2026-10-08**
 - Language: [English](./README.md) | [中文](./README_zh.md)
@@ -58,7 +58,7 @@ A curated, implementation-first list of **agent harness engineering** resources,
 | Evaluation Harnesses & Benchmarks | 29 |
 | Observability & Reliability Operations | 21 |
 | Guardrails, Security & Governance | 27 |
-| Reference Harness Implementations | 92 |
+| Reference Harness Implementations | 93 |
 | Essential Readings & Ecosystem Maps | 39 |
 
 ## Catalog
@@ -415,6 +415,7 @@ Notes:
 | Aperant | [GitHub](https://github.com/AndyMik90/Aperant) | [![star](https://img.shields.io/badge/star-14563-f4b400?style=flat-square)](https://github.com/AndyMik90/Aperant) | coding-agent, parallel, memory | Autonomous multi-agent coding framework with parallel execution, isolated workspaces, QA loops, and persistent memory. |
 | Superset | [GitHub](https://github.com/superset-sh/superset) | [![star](https://img.shields.io/badge/star-14415-f4b400?style=flat-square)](https://github.com/superset-sh/superset) | worktrees, desktop, parallel | Worktree-based desktop orchestrator for running and reviewing parallel CLI coding agents from one workspace. |
 | IronClaw | [GitHub](https://github.com/nearai/ironclaw) | [![star](https://img.shields.io/badge/star-12623-f4b400?style=flat-square)](https://github.com/nearai/ironclaw) | security, wasm, routines | Security-first personal agent harness with WASM sandboxing, routines, tool plugins, and persistent memory. |
+| Rakazo | [GitHub](https://github.com/elie222/rakazo) | [![star](https://img.shields.io/badge/star-12444-f4b400?style=flat-square)](https://github.com/elie222/rakazo) | sandboxing, memory, scheduling | Self-hosted always-on agent platform where each bot gets its own memory, scheduled routines, connected apps (incl. MCP), approval gates, and a sandboxed computer with browser, terminal, and desktop. |
 | Agent S | [GitHub](https://github.com/simular-ai/Agent-S) | [![star](https://img.shields.io/badge/star-12331-f4b400?style=flat-square)](https://github.com/simular-ai/Agent-S) | computer-use, gui-agent, evaluation | Open-source computer-use agent framework with grounding models, reflection, local code execution option, and OSWorld-style evaluation support. |
 | Agent Orchestrator | [GitHub](https://github.com/Untrivial-ai/agent-orchestrator) | [![star](https://img.shields.io/badge/star-12215-f4b400?style=flat-square)](https://github.com/Untrivial-ai/agent-orchestrator) | worktrees, parallel, dashboard | Worktree-based orchestration layer for parallel coding agents with autonomous CI and review feedback handling. |
 | holaOS | [GitHub](https://github.com/holaboss-ai/holaOS) | [![star](https://img.shields.io/badge/star-11329-f4b400?style=flat-square)](https://github.com/holaboss-ai/holaOS) | long-horizon, desktop, durable-state | Desktop-first long-horizon agent environment with runtime, memory, tools, apps, and durable state. |
