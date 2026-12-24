@@ -3480,6 +3480,22 @@ entries:
   license: NOASSERTION
   why_included: README explicitly frames Tandem as a runtime authority layer below the model, governing tools, memory, approvals,
     tenant-aware state, artifacts, and audit evidence.
+- name: agent-preflight
+  repo_url: https://github.com/kestrelq6nb/agent-preflight
+  category: Guardrails, Security & Governance
+  summary_en: Fail-loud preflight gate for coding-agent file tasks, checking readability, UTF-8, syntax, size, and local links
+    with JSON, SARIF 2.1.0, Markdown summary, MCP stdio, and pre-commit/Action integrations.
+  summary_zh: 面向编码代理文件任务的强失败预检门禁，检查可读性、UTF-8、语法、大小与本地链接，支持JSON、SARIF 2.1.0、Markdown摘要、MCP stdio与pre-commit/Action集成。
+  tags:
+  - preflight
+  - fail-loud
+  - guardrails
+  - mcp
+  - sarif
+  stars_snapshot: 0
+  updated_at: '2026-12-25'
+  license: MIT
+  why_included: README and CI document a zero-dependency pre-tool gate that stops coding agents from reading truncated, unreadable, or syntactically broken context files, with MCP stdio server, composite GitHub Action, and SARIF/Markdown reports.
 - name: OpenClaw
   repo_url: https://github.com/openclaw/openclaw
   category: Reference Harness Implementations
