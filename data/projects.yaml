@@ -4267,6 +4267,19 @@ entries:
   license: NOASSERTION
   why_included: Clear reference for supervising parallel terminal agents with isolated worktrees, built-in review surfaces,
     and operator handoff workflows.
+- name: Coppice
+  repo_url: https://github.com/fertile-org/coppice
+  category: Reference Harness Implementations
+  summary_en: Local desktop app for multi-agent coding that runs CLI coding agents side by side on one board, with plan approval and in-app diff review.
+  summary_zh: 面向多代理编程的本地桌面应用，在同一个看板上并行运行多个 CLI 编码代理，支持计划审批与应用内 diff 审阅。
+  tags:
+  - desktop
+  - worktrees
+  - review
+  stars_snapshot: 185
+  updated_at: '2026-12-25'
+  license: Apache-2.0
+  why_included: Clear reference for human approval gates around coding agents, covering the plan before a build and the diff before a merge.
 - name: IronClaw
   repo_url: https://github.com/nearai/ironclaw
   category: Reference Harness Implementations
