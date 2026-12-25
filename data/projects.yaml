@@ -2814,6 +2814,22 @@ entries:
   license: Apache-2.0
   why_included: README explicitly frames HarnessBench as a benchmark for comparing agent harnesses, fixing the base model
     while varying harnesses, containers, and leaderboard outputs.
+- name: WEDex-Harness
+  repo_url: https://github.com/worldEngineDev/WEDex-Harness
+  category: Evaluation Harnesses & Benchmarks
+  summary_en: Shared agent harness behind the WEDex real-world benchmark, in which frontier models control a bimanual robot
+    with two five-fingered hands through tool calls; also runs in MuJoCo.
+  summary_zh: WEDex 真实世界基准所用的统一 agent harness，前沿模型通过工具调用控制带两只五指灵巧手的双臂机器人；也可在 MuJoCo 中运行。
+  tags:
+  - robot-agent
+  - benchmark
+  - real-world
+  stars_snapshot: 4
+  updated_at: '2026-12-22'
+  license: MIT
+  why_included: 'Every model in the WEDex benchmark uses this same harness: at each decision it sees three camera images and
+    a text state report and answers with tool calls that locate points, move the arms and shape the hands; used for 4,305
+    human-judged real-robot trials of seven models on 33 tasks (arXiv:2612.40532).'
 - name: Langfuse
   repo_url: https://github.com/langfuse/langfuse
   category: Observability & Reliability Operations
