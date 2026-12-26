@@ -989,6 +989,20 @@ entries:
   updated_at: '2026-09-18'
   license: Apache-2.0
   why_included: Strong example of a harness runtime built around repairability, rollback, and controlled long-running execution.
+- name: Alook
+  repo_url: https://github.com/alookai/alook
+  category: Harness Architecture & Orchestration
+  summary_en: Open-source multiplayer workspace connecting local Claude Code, Codex, and OpenCode agents into shared team channels with explicit @mention routing and workspace isolation.
+  summary_zh: 开源多人协作工作空间，将本机 Claude Code、Codex 与 OpenCode 代理接入共享团队频道，支持显式 @mention 路由与工作区隔离。
+  tags:
+  - multi-agent
+  - collaboration
+  - cross-agent
+  - local-daemon
+  stars_snapshot: 1700
+  updated_at: '2026-12-26'
+  license: Apache-2.0
+  why_included: README and daemon packages document connecting local Claude Code, Codex, and OpenCode sessions into shared rooms with explicit @mention routing, workspace isolation, and companion docs at https://alook.ai.
 - name: Graphify
   repo_url: https://github.com/Graphify-Labs/graphify
   category: Context & Working-State Engineering
