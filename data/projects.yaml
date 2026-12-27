@@ -975,6 +975,19 @@ entries:
   license: MIT
   why_included: README explicitly distinguishes a harness from a generic agent library and documents runtime boundaries for
     model loop, tools, memory, guardrails, serving, and background execution.
+- name: Plex AI
+  repo_url: https://github.com/pnetcloud/plex-ai
+  category: Harness Architecture & Orchestration
+  summary_en: Configures specialist agent roles and per-role model profiles in Codex, Claude Code, and Antigravity.
+  summary_zh: 为 Codex、Claude Code 和 Antigravity 配置专业代理角色及各角色的模型配置。
+  tags:
+  - orchestration
+  - coding-agents
+  - model-profiles
+  stars_snapshot: 187
+  updated_at: '2026-12-27'
+  license: MIT
+  why_included: Publishes role definitions, profile settings, and scripts to validate task handoffs between agents.
 - name: hankweave
   repo_url: https://github.com/SouthBridgeAI/hankweave-runtime
   category: Harness Architecture & Orchestration
