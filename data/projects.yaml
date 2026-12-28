@@ -3480,6 +3480,21 @@ entries:
   license: NOASSERTION
   why_included: README explicitly frames Tandem as a runtime authority layer below the model, governing tools, memory, approvals,
     tenant-aware state, artifacts, and audit evidence.
+- name: Apidly MCP server
+  repo_url: https://github.com/apidly-ltd/apidly-mcp
+  category: Guardrails, Security & Governance
+  summary_en: MCP server that lets an agent list, launch and stop GPU servers and endpoints, read-only by default, with
+    opt-in writes, hourly spend caps, max runtime and idle rules.
+  summary_zh: MCP 服务器，让代理列出、启动和停止 GPU 服务器与端点；默认只读，写操作需显式开启，并支持每小时花费上限、最长运行时间和空闲规则。
+  tags:
+  - mcp
+  - spend-limits
+  - guardrails
+  stars_snapshot: 2
+  updated_at: '2026-12-26'
+  license: Apache-2.0
+  why_included: README documents read-only default, an explicit --allow-writes flag and --max-hourly-usd cap for agent-driven
+    GPU server control.
 - name: OpenClaw
   repo_url: https://github.com/openclaw/openclaw
   category: Reference Harness Implementations
