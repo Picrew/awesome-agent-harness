@@ -2814,6 +2814,21 @@ entries:
   license: Apache-2.0
   why_included: README explicitly frames HarnessBench as a benchmark for comparing agent harnesses, fixing the base model
     while varying harnesses, containers, and leaderboard outputs.
+- name: SafeSight Fresh Bug-Fix
+  repo_url: https://github.com/safesightanalytics/safesight-agent
+  category: Evaluation Harnesses & Benchmarks
+  summary_en: Open-source harness and monthly coding-agent benchmark built from recently merged bug fixes, graded on held-out
+    tests.
+  summary_zh: 开源评测框架与每月更新的编码智能体基准，任务来自近期合并的缺陷修复，使用保留的测试评分。
+  tags:
+  - benchmark
+  - coding
+  - evaluation
+  stars_snapshot: 0
+  updated_at: '2026-12-28'
+  license: Apache-2.0
+  why_included: Open-source coding-agent evaluation harness with a documented sandbox; the changelog records two answer leaks
+    found and closed in 0.2.0.
 - name: Langfuse
   repo_url: https://github.com/langfuse/langfuse
   category: Observability & Reliability Operations
