@@ -499,6 +499,7 @@ Notes:
 
 ## Maintenance Notes
 
+- [RankInPublic Agent API & MCP](https://github.com/sonnet35/rankinpublic-agents) — Zero-auth Streamable HTTP MCP server (`https://rankinpublic.xyz/api/mcp`) and full agent discovery contract (`llms.txt`, `SKILL.md`, `/.well-known/mcp.json`) for autonomous SaaS launches.
 - Source of truth: `data/projects.yaml`
 - Regenerate README files: `python3 scripts/render_readme.py`
 - Verify catalog and links: `python3 scripts/verify_catalog.py`
