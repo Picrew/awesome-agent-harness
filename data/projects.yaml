@@ -5329,3 +5329,23 @@ entries:
   updated_at: '2025-01-01'
   license: n/a
   why_included: High-signal practitioner framing for harness-first implementation.
+- name: ChronoVM
+  repo_url: https://github.com/apenugon/chronovm
+  category: Execution Substrates & Sandboxing
+  summary_en: Bare-metal Linux 6.12 KVM microVMs and Tier-0 Wasm sandboxes built for
+    agent swarms, with millisecond Merkle CoW forking, live CPU/RAM scaling, 3-way
+    parallel merges, $0/hr HITL freeze, and hosted MCP + Python/TypeScript SDKs.
+  summary_zh: 面向多代理集群的裸金属 Linux 6.12 KVM 微虚拟机与 Tier-0 Wasm 沙箱，支持毫秒级
+    Merkle 写时复制分叉、在线 CPU/内存扩缩容、三路并行合并、$0/小时人工审批冻结及托管 MCP/SDK。
+  tags:
+  - microvm
+  - sandbox
+  - wasm
+  - mcp
+  - agent-swarms
+  stars_snapshot: 0
+  updated_at: '2026-12-30'
+  license: Apache-2.0
+  why_included: Combines hardware-isolated KVM microVMs and sub-millisecond Wasm
+    capability isolates behind a unified MCP/SDK surface with verifiable Ed25519
+    execution receipts and multi-agent CoW branching/merging.
