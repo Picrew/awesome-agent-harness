@@ -3480,6 +3480,21 @@ entries:
   license: NOASSERTION
   why_included: README explicitly frames Tandem as a runtime authority layer below the model, governing tools, memory, approvals,
     tenant-aware state, artifacts, and audit evidence.
+- name: JEV Perspective & Video Safety Gate MCP
+  repo_url: https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp
+  category: Guardrails, Security & Governance
+  summary_en: Drop-in Google Perspective API migration and multimodal short-video safety/compliance gate MCP server (stdio and
+    Streamable HTTP) covering 210+ regional AI, privacy, and toxicity enforcement packs.
+  summary_zh: Google Perspective API 零痛迁移与多模态短视频合规安全门禁 MCP 服务器（支持 stdio 与 Streamable HTTP），内置 210+ 项区域 AI 隐私与内容风控包。
+  tags:
+  - mcp
+  - guardrails
+  - safety
+  stars_snapshot: 0
+  updated_at: '2026-12-31'
+  license: MIT
+  why_included: README documents a drop-in Perspective API migration path and deterministic pre-publish safety/compliance gates
+    for agentic and multimodal workflows with 210+ regional policy packs.
 - name: OpenClaw
   repo_url: https://github.com/openclaw/openclaw
   category: Reference Harness Implementations
