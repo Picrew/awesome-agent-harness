@@ -3480,6 +3480,21 @@ entries:
   license: NOASSERTION
   why_included: README explicitly frames Tandem as a runtime authority layer below the model, governing tools, memory, approvals,
     tenant-aware state, artifacts, and audit evidence.
+- name: poise
+  repo_url: https://github.com/gcuder/poise
+  category: Guardrails, Security & Governance
+  summary_en: Generator that fits a harness to an existing repository, with AGENTS.md, import-boundary checks that explain
+    each fix, a plan gate for larger edits, and hooks for Claude Code, Codex, OpenCode, and Pi.
+  summary_zh: 为现有代码仓库生成 harness 的工具，包含 AGENTS.md、附带修复说明的导入边界检查、较大改动前的计划门禁，以及适用于 Claude Code、Codex、OpenCode 与 Pi 的 hooks。
+  tags:
+  - guardrails
+  - agents-md
+  - coding-agents
+  stars_snapshot: 5
+  updated_at: '2027-01-01'
+  license: Apache-2.0
+  why_included: Keeps every repository rule as data in one file and enforces it with the same scripts after edits and at commit,
+    across four coding agents.
 - name: OpenClaw
   repo_url: https://github.com/openclaw/openclaw
   category: Reference Harness Implementations
