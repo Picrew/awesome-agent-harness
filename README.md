@@ -2,9 +2,9 @@
 
 A curated, implementation-first list of **agent harness engineering** resources, with GitHub projects as the primary focus.
 
-- Total entries: **375**
-- GitHub entries: **341 (90.9%)**
-- GitHub in project categories (excluding readings): **336/336 (100.0%)**
+- Total entries: **378**
+- GitHub entries: **344 (91.0%)**
+- GitHub in project categories (excluding readings): **339/339 (100.0%)**
 - Categories: **9**
 - Last verified: **2026-10-08**
 - Language: [English](./README.md) | [中文](./README_zh.md)
@@ -55,9 +55,9 @@ A curated, implementation-first list of **agent harness engineering** resources,
 | Context & Working-State Engineering | 32 |
 | Execution Substrates & Sandboxing | 27 |
 | Protocols, Tool Interfaces & Agent Contracts | 42 |
-| Evaluation Harnesses & Benchmarks | 29 |
+| Evaluation Harnesses & Benchmarks | 30 |
 | Observability & Reliability Operations | 21 |
-| Guardrails, Security & Governance | 27 |
+| Guardrails, Security & Governance | 29 |
 | Reference Harness Implementations | 92 |
 | Essential Readings & Ecosystem Maps | 39 |
 
@@ -293,6 +293,7 @@ Notes:
 | OpenHands Benchmarks | [GitHub](https://github.com/OpenHands/benchmarks) | [![star](https://img.shields.io/badge/star-124-f4b400?style=flat-square)](https://github.com/OpenHands/benchmarks) | openhands, eval, harness | Evaluation harness and benchmark definitions for OpenHands systems. |
 | WebArena-Verified | [GitHub](https://github.com/ServiceNow/webarena-verified) | [![star](https://img.shields.io/badge/star-60-f4b400?style=flat-square)](https://github.com/ServiceNow/webarena-verified) | web-agent, benchmark, deterministic | Verified web-agent benchmark with deterministic evaluators. |
 | HarnessBench | [GitHub](https://github.com/reacher-z/HarnessBench) | [![star](https://img.shields.io/badge/star-54-f4b400?style=flat-square)](https://github.com/reacher-z/HarnessBench) | harness-comparison, browser-agent, benchmark | Benchmark for comparing agent harnesses on the same everyday web tasks with fixed models and per-harness containers. |
+| tool-calling-abstention-bench | [GitHub](https://github.com/LaertesAI/tool-calling-abstention-bench) | - | benchmark, tool-calling, abstention, prompt-injection, evaluation | Bilingual (EN/DE) zero-dependency LLM evaluation harness with 160 strict-schema cases testing unseen tool calling, capability-gap abstention, and prompt-injection resistance against any OpenAI-compatible endpoint. |
 
 <a id="observability-reliability-operations"></a>
 ### Observability & Reliability Operations
@@ -353,6 +354,8 @@ Notes:
 | Sponsio | [GitHub](https://github.com/SponsioLabs/Sponsio) | [![star](https://img.shields.io/badge/star-441-f4b400?style=flat-square)](https://github.com/SponsioLabs/Sponsio) | contracts, runtime-safety, guardrails | Runtime enforcement layer that checks every agent action against deterministic contracts before execution. |
 | DashClaw | [GitHub](https://github.com/ucsandman/DashClaw) | [![star](https://img.shields.io/badge/star-306-f4b400?style=flat-square)](https://github.com/ucsandman/DashClaw) | approvals, policy, audit | Governance layer that intercepts risky agent actions, enforces policy, routes approvals, and records audit-ready decision trails. |
 | Tandem | [GitHub](https://github.com/frumu-ai/tandem) | [![star](https://img.shields.io/badge/star-121-f4b400?style=flat-square)](https://github.com/frumu-ai/tandem) | runtime-authority, approvals, audit | Governed runtime authority layer for agents with scoped execution, tool visibility, permissioned memory, approval gates, and audit trails. |
+| apify-clean-web-mcp | [GitHub](https://github.com/LaertesAI/apify-clean-web-mcp) | - | mcp, prompt-injection, web-fetching, guardrails, ssrf | Deterministic, prompt-injection-safe HTML-to-Markdown web fetcher and MCP-ready Apify Actor with SSRF/IP-pinning hardening, hidden-content stripping, deduplication, and hard byte budgets. |
+| laertes-redact-mcp | [GitHub](https://github.com/LaertesAI/laertes-redact-mcp) | - | mcp, rust, privacy, pii-redaction, guardrails | 100% offline Rust MCP server and CLI for deterministic secret and PII redaction with an in-memory reversible session vault and single-call JSON job-file batch execution. |
 
 <a id="reference-harness-implementations"></a>
 ### Reference Harness Implementations

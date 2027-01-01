@@ -2,9 +2,9 @@
 
 一个面向 **Agent Harness Engineering** 的工程实践清单，优先收录可直接落地的 GitHub 项目。
 
-- 当前条目数: **375**
-- GitHub 条目: **341 (90.9%)**
-- 项目分类 GitHub 占比（不含阅读类）: **336/336 (100.0%)**
+- 当前条目数: **378**
+- GitHub 条目: **344 (91.0%)**
+- 项目分类 GitHub 占比（不含阅读类）: **339/339 (100.0%)**
 - 分类数量: **9**
 - 最近核对日期: **2026-10-08**
 - 语言: [English](./README.md) | [中文](./README_zh.md)
@@ -55,9 +55,9 @@
 | Context & Working-State Engineering | 32 |
 | Execution Substrates & Sandboxing | 27 |
 | Protocols, Tool Interfaces & Agent Contracts | 42 |
-| Evaluation Harnesses & Benchmarks | 29 |
+| Evaluation Harnesses & Benchmarks | 30 |
 | Observability & Reliability Operations | 21 |
-| Guardrails, Security & Governance | 27 |
+| Guardrails, Security & Governance | 29 |
 | Reference Harness Implementations | 92 |
 | Essential Readings & Ecosystem Maps | 39 |
 
@@ -293,6 +293,7 @@
 | OpenHands Benchmarks | [GitHub](https://github.com/OpenHands/benchmarks) | [![star](https://img.shields.io/badge/star-124-f4b400?style=flat-square)](https://github.com/OpenHands/benchmarks) | openhands, eval, harness | OpenHands 体系的评测 harness 与基准定义。 |
 | WebArena-Verified | [GitHub](https://github.com/ServiceNow/webarena-verified) | [![star](https://img.shields.io/badge/star-60-f4b400?style=flat-square)](https://github.com/ServiceNow/webarena-verified) | web-agent, benchmark, deterministic | 带确定性评测器的已验证 Web 代理基准。 |
 | HarnessBench | [GitHub](https://github.com/reacher-z/HarnessBench) | [![star](https://img.shields.io/badge/star-54-f4b400?style=flat-square)](https://github.com/reacher-z/HarnessBench) | harness-comparison, browser-agent, benchmark | 用固定模型在相同日常网页任务上比较不同 agent harness 的基准，并为每个 harness 使用独立容器。 |
+| tool-calling-abstention-bench | [GitHub](https://github.com/LaertesAI/tool-calling-abstention-bench) | - | benchmark, tool-calling, abstention, prompt-injection, evaluation | 双语（英/德）零依赖 LLM 评测基准与运行器，包含 160 条严格 Schema 用例，测试任意 OpenAI 兼容端点的未见工具调用、能力缺口弃权及提示注入防护。 |
 
 <a id="observability-reliability-operations"></a>
 ### Observability & Reliability Operations
@@ -353,6 +354,8 @@
 | Sponsio | [GitHub](https://github.com/SponsioLabs/Sponsio) | [![star](https://img.shields.io/badge/star-441-f4b400?style=flat-square)](https://github.com/SponsioLabs/Sponsio) | contracts, runtime-safety, guardrails | 运行时强制执行层，在代理动作执行前用确定性契约逐项检查。 |
 | DashClaw | [GitHub](https://github.com/ucsandman/DashClaw) | [![star](https://img.shields.io/badge/star-306-f4b400?style=flat-square)](https://github.com/ucsandman/DashClaw) | approvals, policy, audit | 面向代理的治理层，可拦截高风险动作、执行策略、路由审批，并记录可审计的决策轨迹。 |
 | Tandem | [GitHub](https://github.com/frumu-ai/tandem) | [![star](https://img.shields.io/badge/star-121-f4b400?style=flat-square)](https://github.com/frumu-ai/tandem) | runtime-authority, approvals, audit | 面向代理的运行时权限治理层，提供作用域执行、工具可见性、权限化记忆、审批门禁与审计轨迹。 |
+| apify-clean-web-mcp | [GitHub](https://github.com/LaertesAI/apify-clean-web-mcp) | - | mcp, prompt-injection, web-fetching, guardrails, ssrf | 确定性、防提示注入的 HTML 转 Markdown 网页抓取器与 MCP 就绪 Apify Actor，内置 SSRF/IP 固定防护、隐藏内容剥离、去重与硬字节预算。 |
+| laertes-redact-mcp | [GitHub](https://github.com/LaertesAI/laertes-redact-mcp) | - | mcp, rust, privacy, pii-redaction, guardrails | 100% 离线的 Rust MCP 服务器与 CLI，提供确定性密钥与 PII 脱敏、本地可逆会话保险库以及单次调用 JSON 任务文件批处理执行。 |
 
 <a id="reference-harness-implementations"></a>
 ### Reference Harness Implementations
