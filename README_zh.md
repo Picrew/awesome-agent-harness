@@ -2,9 +2,9 @@
 
 一个面向 **Agent Harness Engineering** 的工程实践清单，优先收录可直接落地的 GitHub 项目。
 
-- 当前条目数: **378**
-- GitHub 条目: **343 (90.7%)**
-- 项目分类 GitHub 占比（不含阅读类）: **338/339 (99.7%)**
+- 当前条目数: **381**
+- GitHub 条目: **346 (90.8%)**
+- 项目分类 GitHub 占比（不含阅读类）: **341/342 (99.7%)**
 - 分类数量: **9**
 - 最近核对日期: **2026-10-08**
 - 语言: [English](./README.md) | [中文](./README_zh.md)
@@ -51,8 +51,8 @@
 
 | 分类 | 条目数 |
 | --- | ---: |
-| Harness Architecture & Orchestration | 66 |
-| Context & Working-State Engineering | 32 |
+| Harness Architecture & Orchestration | 67 |
+| Context & Working-State Engineering | 34 |
 | Execution Substrates & Sandboxing | 27 |
 | Protocols, Tool Interfaces & Agent Contracts | 42 |
 | Evaluation Harnesses & Benchmarks | 30 |
@@ -139,6 +139,7 @@
 | Water | [GitHub](https://github.com/manthanguptaa/water) | [![star](https://img.shields.io/badge/star-337-f4b400?style=flat-square)](https://github.com/manthanguptaa/water) | python, framework, approval-gates | Python agent harness 框架，覆盖编排、韧性、可观测性、护栏、审批门禁、沙箱与部署。 |
 | OmniCoreAgent | [GitHub](https://github.com/omnirexflora-labs/omnicoreagent) | [![star](https://img.shields.io/badge/star-245-f4b400?style=flat-square)](https://github.com/omnirexflora-labs/omnicoreagent) | python, mcp, serving | Python 生产级 harness，包含模型循环、工具、MCP、记忆、工作区文件、护栏、事件、子代理、后台任务与 REST/SSE 服务。 |
 | hankweave | [GitHub](https://github.com/SouthBridgeAI/hankweave-runtime) | [![star](https://img.shields.io/badge/star-135-f4b400?style=flat-square)](https://github.com/SouthBridgeAI/hankweave-runtime) | long-horizon, runtime, checkpoints | 面向长任务的无界面运行时，可编排现有 agent harness，并提供 sentinels、循环、检查点与事件日志。 |
+| nostos-router-sdk | [GitHub](https://github.com/LaertesAI/nostos-router-sdk) | - | routing, local-llm, abstention, sdk, orchestration | Python 与 TypeScript SDK，通过小型本地模型执行严格 Schema 校验与弃权路由，仅在必要时升级至云端大模型。 |
 
 <a id="context-working-state-engineering"></a>
 ### Context & Working-State Engineering
@@ -177,6 +178,8 @@
 | context-space | [GitHub](https://github.com/context-space/context-space) | [![star](https://img.shields.io/badge/star-814-f4b400?style=flat-square)](https://github.com/context-space/context-space) | context, infrastructure, mcp | 聚焦上下文工程基础设施的项目，强调 MCP 生态集成能力。 |
 | Memorix | [GitHub](https://github.com/AVIDS2/memorix) | [![star](https://img.shields.io/badge/star-792-f4b400?style=flat-square)](https://github.com/AVIDS2/memorix) | memory, mcp, cross-agent | 本地优先的跨代理记忆控制平面，支持 MCP、工作区同步、会话与编排状态。 |
 | sd0x-dev-flow | [GitHub](https://github.com/sd0xdev/sd0x-dev-flow) | [![star](https://img.shields.io/badge/star-189-f4b400?style=flat-square)](https://github.com/sd0xdev/sd0x-dev-flow) | hooks, state-machine, claude-code | Claude Code harness 层，提供钩子强制双重评审、持久状态机门禁、上下文压缩恢复与 fail-closed 安全机制。 |
+| laertes-ast-map | [GitHub](https://github.com/LaertesAI/laertes-ast-map) | - | mcp, rust, repo-map, ast, context | 零依赖 Rust MCP 服务器与 CLI，在严格字节预算内为编程代理构建紧凑的仓库与符号索引图。 |
+| laertes-budget-mcp | [GitHub](https://github.com/LaertesAI/laertes-budget-mcp) | - | mcp, rust, context-budget, log-compression, cli | Rust MCP 服务器与 CLI，可将冗长的构建、测试和 Diff 输出压缩到硬字节预算内而不丢失关键错误行，并支持本地完整日志回溯。 |
 
 <a id="execution-substrates-sandboxing"></a>
 ### Execution Substrates & Sandboxing

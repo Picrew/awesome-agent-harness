@@ -5377,3 +5377,51 @@ entries:
   updated_at: '2027-01-01'
   why_included: Measures three critical agent-harness failure modes—strict schema accuracy, honest abstention on missing capabilities,
     and prompt-injection resistance—with a deterministic mock test suite.
+- name: laertes-budget-mcp
+  repo_url: https://github.com/LaertesAI/laertes-budget-mcp
+  category: Context & Working-State Engineering
+  summary_en: Rust MCP server and CLI that compresses long build, test, and diff outputs to a hard byte budget without dropping
+    error lines, with local full-log spill and recovery.
+  summary_zh: Rust MCP 服务器与 CLI，可将冗长的构建、测试和 Diff 输出压缩到硬字节预算内而不丢失关键错误行，并支持本地完整日志回溯。
+  tags:
+  - mcp
+  - rust
+  - context-budget
+  - log-compression
+  - cli
+  stars_snapshot: 0
+  updated_at: '2027-01-01'
+  why_included: Prevents tool-output context bloat in coding-agent harnesses by enforcing deterministic byte budgets while
+    preserving compiler and test failure blocks.
+- name: laertes-ast-map
+  repo_url: https://github.com/LaertesAI/laertes-ast-map
+  category: Context & Working-State Engineering
+  summary_en: Zero-dependency Rust MCP server and CLI that builds compact repository and symbol maps within a strict byte
+    budget for coding agents.
+  summary_zh: 零依赖 Rust MCP 服务器与 CLI，在严格字节预算内为编程代理构建紧凑的仓库与符号索引图。
+  tags:
+  - mcp
+  - rust
+  - repo-map
+  - ast
+  - context
+  stars_snapshot: 0
+  updated_at: '2027-01-01'
+  why_included: Gives agent harnesses fast, bounded structural orientation over codebases without blind recursive grep/ls
+    loops.
+- name: nostos-router-sdk
+  repo_url: https://github.com/LaertesAI/nostos-router-sdk
+  category: Harness Architecture & Orchestration
+  summary_en: Python and TypeScript SDK that routes tool calls through a small local model with strict schema validation and
+    abstention before escalating to cloud LLMs.
+  summary_zh: Python 与 TypeScript SDK，通过小型本地模型执行严格 Schema 校验与弃权路由，仅在必要时升级至云端大模型。
+  tags:
+  - routing
+  - local-llm
+  - abstention
+  - sdk
+  - orchestration
+  stars_snapshot: 0
+  updated_at: '2027-01-01'
+  why_included: Demonstrates tiered local-first tool-call routing with explicit abstention fallbacks to cut cloud token cost
+    in agent workflows.
