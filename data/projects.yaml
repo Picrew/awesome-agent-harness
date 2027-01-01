@@ -5346,7 +5346,7 @@ entries:
   why_included: Provides deterministic pre-LLM secret/PII masking and reversible local restoration over MCP stdio with zero
     network or model dependencies.
 - name: apify-clean-web-mcp
-  repo_url: https://github.com/LaertesAI/apify-clean-web-mcp
+  repo_url: https://apify.com/renelaertes/apify-clean-web-mcp
   category: Guardrails, Security & Governance
   summary_en: Deterministic, prompt-injection-safe HTML-to-Markdown web fetcher and MCP-ready Apify Actor with SSRF/IP-pinning
     hardening, hidden-content stripping, deduplication, and hard byte budgets.

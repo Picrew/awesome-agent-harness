@@ -3,8 +3,8 @@
 一个面向 **Agent Harness Engineering** 的工程实践清单，优先收录可直接落地的 GitHub 项目。
 
 - 当前条目数: **378**
-- GitHub 条目: **344 (91.0%)**
-- 项目分类 GitHub 占比（不含阅读类）: **339/339 (100.0%)**
+- GitHub 条目: **343 (90.7%)**
+- 项目分类 GitHub 占比（不含阅读类）: **338/339 (99.7%)**
 - 分类数量: **9**
 - 最近核对日期: **2026-10-08**
 - 语言: [English](./README.md) | [中文](./README_zh.md)
@@ -354,7 +354,7 @@
 | Sponsio | [GitHub](https://github.com/SponsioLabs/Sponsio) | [![star](https://img.shields.io/badge/star-441-f4b400?style=flat-square)](https://github.com/SponsioLabs/Sponsio) | contracts, runtime-safety, guardrails | 运行时强制执行层，在代理动作执行前用确定性契约逐项检查。 |
 | DashClaw | [GitHub](https://github.com/ucsandman/DashClaw) | [![star](https://img.shields.io/badge/star-306-f4b400?style=flat-square)](https://github.com/ucsandman/DashClaw) | approvals, policy, audit | 面向代理的治理层，可拦截高风险动作、执行策略、路由审批，并记录可审计的决策轨迹。 |
 | Tandem | [GitHub](https://github.com/frumu-ai/tandem) | [![star](https://img.shields.io/badge/star-121-f4b400?style=flat-square)](https://github.com/frumu-ai/tandem) | runtime-authority, approvals, audit | 面向代理的运行时权限治理层，提供作用域执行、工具可见性、权限化记忆、审批门禁与审计轨迹。 |
-| apify-clean-web-mcp | [GitHub](https://github.com/LaertesAI/apify-clean-web-mcp) | - | mcp, prompt-injection, web-fetching, guardrails, ssrf | 确定性、防提示注入的 HTML 转 Markdown 网页抓取器与 MCP 就绪 Apify Actor，内置 SSRF/IP 固定防护、隐藏内容剥离、去重与硬字节预算。 |
+| apify-clean-web-mcp | [Reference](https://apify.com/renelaertes/apify-clean-web-mcp) | - | mcp, prompt-injection, web-fetching, guardrails, ssrf | 确定性、防提示注入的 HTML 转 Markdown 网页抓取器与 MCP 就绪 Apify Actor，内置 SSRF/IP 固定防护、隐藏内容剥离、去重与硬字节预算。 |
 | laertes-redact-mcp | [GitHub](https://github.com/LaertesAI/laertes-redact-mcp) | - | mcp, rust, privacy, pii-redaction, guardrails | 100% 离线的 Rust MCP 服务器与 CLI，提供确定性密钥与 PII 脱敏、本地可逆会话保险库以及单次调用 JSON 任务文件批处理执行。 |
 
 <a id="reference-harness-implementations"></a>

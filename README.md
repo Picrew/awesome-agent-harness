@@ -3,8 +3,8 @@
 A curated, implementation-first list of **agent harness engineering** resources, with GitHub projects as the primary focus.
 
 - Total entries: **378**
-- GitHub entries: **344 (91.0%)**
-- GitHub in project categories (excluding readings): **339/339 (100.0%)**
+- GitHub entries: **343 (90.7%)**
+- GitHub in project categories (excluding readings): **338/339 (99.7%)**
 - Categories: **9**
 - Last verified: **2026-10-08**
 - Language: [English](./README.md) | [中文](./README_zh.md)
@@ -354,7 +354,7 @@ Notes:
 | Sponsio | [GitHub](https://github.com/SponsioLabs/Sponsio) | [![star](https://img.shields.io/badge/star-441-f4b400?style=flat-square)](https://github.com/SponsioLabs/Sponsio) | contracts, runtime-safety, guardrails | Runtime enforcement layer that checks every agent action against deterministic contracts before execution. |
 | DashClaw | [GitHub](https://github.com/ucsandman/DashClaw) | [![star](https://img.shields.io/badge/star-306-f4b400?style=flat-square)](https://github.com/ucsandman/DashClaw) | approvals, policy, audit | Governance layer that intercepts risky agent actions, enforces policy, routes approvals, and records audit-ready decision trails. |
 | Tandem | [GitHub](https://github.com/frumu-ai/tandem) | [![star](https://img.shields.io/badge/star-121-f4b400?style=flat-square)](https://github.com/frumu-ai/tandem) | runtime-authority, approvals, audit | Governed runtime authority layer for agents with scoped execution, tool visibility, permissioned memory, approval gates, and audit trails. |
-| apify-clean-web-mcp | [GitHub](https://github.com/LaertesAI/apify-clean-web-mcp) | - | mcp, prompt-injection, web-fetching, guardrails, ssrf | Deterministic, prompt-injection-safe HTML-to-Markdown web fetcher and MCP-ready Apify Actor with SSRF/IP-pinning hardening, hidden-content stripping, deduplication, and hard byte budgets. |
+| apify-clean-web-mcp | [Reference](https://apify.com/renelaertes/apify-clean-web-mcp) | - | mcp, prompt-injection, web-fetching, guardrails, ssrf | Deterministic, prompt-injection-safe HTML-to-Markdown web fetcher and MCP-ready Apify Actor with SSRF/IP-pinning hardening, hidden-content stripping, deduplication, and hard byte budgets. |
 | laertes-redact-mcp | [GitHub](https://github.com/LaertesAI/laertes-redact-mcp) | - | mcp, rust, privacy, pii-redaction, guardrails | 100% offline Rust MCP server and CLI for deterministic secret and PII redaction with an in-memory reversible session vault and single-call JSON job-file batch execution. |
 
 <a id="reference-harness-implementations"></a>
