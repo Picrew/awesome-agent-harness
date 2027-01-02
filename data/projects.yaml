@@ -5329,3 +5329,19 @@ entries:
   updated_at: '2025-01-01'
   license: n/a
   why_included: High-signal practitioner framing for harness-first implementation.
+- name: superblood
+  repo_url: https://github.com/yanstd888/superblood
+  category: Reference Harness Implementations
+  summary_en: Pre-alpha coding-agent harness in Blood with quota-aware 429 fallback, Telegram supervision, scope-lock, and secret redaction.
+  summary_zh: 使用 Blood 编写的预发布版编程智能体运行框架，具备配额感知与 429 回退、Telegram 监督、作用域锁定和密钥脱敏功能。
+  tags:
+  - coding-agent
+  - cli
+  - self-hosted
+  - telegram
+  - quota-aware
+  - guardrails
+  stars_snapshot: 1
+  updated_at: '2027-01-02'
+  license: MIT
+  why_included: Reference implementation of quota/RPM-aware harness operation under real rate limits, with Telegram supervision and secret redaction for cheap-VPS deployment.
