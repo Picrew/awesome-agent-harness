@@ -5345,22 +5345,6 @@ entries:
   updated_at: '2027-01-01'
   why_included: Provides deterministic pre-LLM secret/PII masking and reversible local restoration over MCP stdio with zero
     network or model dependencies.
-- name: apify-clean-web-mcp
-  repo_url: https://apify.com/renelaertes/apify-clean-web-mcp
-  category: Guardrails, Security & Governance
-  summary_en: Deterministic, prompt-injection-safe HTML-to-Markdown web fetcher and MCP-ready Apify Actor with SSRF/IP-pinning
-    hardening, hidden-content stripping, deduplication, and hard byte budgets.
-  summary_zh: 确定性、防提示注入的 HTML 转 Markdown 网页抓取器与 MCP 就绪 Apify Actor，内置 SSRF/IP 固定防护、隐藏内容剥离、去重与硬字节预算。
-  tags:
-  - mcp
-  - prompt-injection
-  - web-fetching
-  - guardrails
-  - ssrf
-  stars_snapshot: 0
-  updated_at: '2027-01-01'
-  why_included: Hardens untrusted web ingestion for agent harnesses by stripping hidden injections and enforcing strict byte
-    budgets deterministically without a browser.
 - name: tool-calling-abstention-bench
   repo_url: https://github.com/LaertesAI/tool-calling-abstention-bench
   category: Evaluation Harnesses & Benchmarks
