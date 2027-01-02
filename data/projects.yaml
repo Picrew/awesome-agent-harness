@@ -2814,6 +2814,19 @@ entries:
   license: Apache-2.0
   why_included: README explicitly frames HarnessBench as a benchmark for comparing agent harnesses, fixing the base model
     while varying harnesses, containers, and leaderboard outputs.
+- name: HaveSome SDD
+  repo_url: https://github.com/Zacaria/havesome-sdd
+  category: Evaluation Harnesses & Benchmarks
+  summary_en: Benchmark comparing spec-driven development frameworks with Claude Code and Codex on the same cases and hidden tests.
+  summary_zh: 使用 Claude Code 和 Codex，在相同案例和隐藏测试上比较规范驱动开发框架的基准。
+  tags:
+  - harness-comparison
+  - spec-driven-development
+  - benchmark
+  stars_snapshot: 0
+  updated_at: '2026-12-28'
+  license: NOASSERTION
+  why_included: The README describes a benchmark that runs different spec-driven development frameworks on the same cases with hidden tests and a simulated Product Owner.
 - name: Langfuse
   repo_url: https://github.com/langfuse/langfuse
   category: Observability & Reliability Operations
